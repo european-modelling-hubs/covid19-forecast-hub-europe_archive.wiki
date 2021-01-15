@@ -1,5 +1,5 @@
 # Contents
-* Home
+* [Home](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki)
 * Structure of the repository
 
 ## Forecasting
