@@ -4,8 +4,8 @@
 
 ## Forecasting
 * Preparing your submission
-* Forecast Data Format
-* Foreacst Targets
+* Forecast data format
+* Forecast targets
 * Checking your submission in Python or R
 
 ## Submitting
