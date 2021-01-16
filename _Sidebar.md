@@ -4,8 +4,8 @@
 #### For forecasters: Preparing, forecasting, and submitting
 * [Preparing to submit](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Preparing-to-submit)
 * Forecasting
-  * Forecast data format
   * Forecast targets
+  * Forecast format
   * Checking your submission in Python or R
 * Submitting
   * Submission via GitHub
