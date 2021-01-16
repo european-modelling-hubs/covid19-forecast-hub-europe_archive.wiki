@@ -2,7 +2,10 @@
 * [Key files](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Key-files)
 
 #### For forecasters: Preparing, forecasting, and submitting
-* [Preparing to submit](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Preparing-to-submit)
+* Preparing to submit(https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Preparing-to-submit)
+  * [Creating a sub-directory](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Creating-a-team-directory)
+  * Meta data
+  * [Licensing](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Licensing)
 * Forecasting
   * [Targets and horizons](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Targets-and-horizons)
   * Forecast format
@@ -11,7 +14,6 @@
   * Submission via GitHub
   * Automatic Validation Checks
   * Troubleshooting Pull Requests
-  * [Licensing](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Licensing)
 
 #### For developers: Evaluation and ensembling
 * [Forecast evaluation and ensemble building](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Ensembling-and-evaluation)
