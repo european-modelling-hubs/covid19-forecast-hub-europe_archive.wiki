@@ -2,7 +2,7 @@
 * [Key files](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Key-files)
 
 #### Forecasting
-* Preparing your submission
+* [Preparing to submit](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Preparing-to-submit)
 * Forecast data format
 * Forecast targets
 * Checking your submission in Python or R
