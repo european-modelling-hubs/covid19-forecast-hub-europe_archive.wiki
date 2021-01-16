@@ -22,7 +22,7 @@ We encourage you to include a license file. Please use the following format:
 
 `LICENSE-team.txt`
 
-Links to some commonly used licenses can be found [here](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki).
+Links to some commonly used licenses can be found [here](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Licensing).
 
 ### Forecasts
 The `team-model` directory is where you will store and submit all your forecasts. When you have prepared a forecast in line with [submission guidelines](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki), please submit files via a pull request. This will also trigger our validation scripts to check the data format. We provide a [step-by-step explanation](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki) on how to do this, using only the user interface of the GitHub website and a shorter explanation for more experienced GitHub users.
