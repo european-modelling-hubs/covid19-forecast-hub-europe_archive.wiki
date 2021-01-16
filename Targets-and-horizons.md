@@ -36,4 +36,4 @@ Forecasts can be submitted once per week only. Submission can be at any time bet
 ## Location
 You can submit a forecast for a single country, or any combination of the 26 EU nations and the UK.
 
-Currently we do not accept sub-national forecasts. Sub-national country datasets can be incompatible, making comparisons between forecasts unclear.
+Currently we do not accept sub-national forecasts. Sub-national country datasets can be incompatible with each over and over time, making comparisons between forecasts unclear.
