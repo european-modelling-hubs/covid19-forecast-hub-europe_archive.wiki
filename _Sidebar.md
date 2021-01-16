@@ -14,5 +14,5 @@
   * Licensing
 
 #### For developers: Evaluation and ensembling
-* Forecast evaluation and ensemble building
+* [Forecast evaluation and ensemble building](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Ensembling-and-evaluation)
 * Creation of an equally weighted ensemble forecast
