@@ -22,13 +22,15 @@ We evaluate forecasts against [ECDC data](https://www.ecdc.europa.eu/en/geograph
 ECDC data are collected between Monday and Wednesday for the whole of the preceding week and published on Thursdays. For example, new cases and deaths between Monday 4th January 2021 to Sunday 10th January were reported as the first ECDC week of 2021 (Week 2021-01). Data for that week was first published on the following Thursday 14th January. The ECDC provide a [data dictionary](https://www.ecdc.europa.eu/sites/default/files/documents/2021-01-13_Variable_Dictionary_and_Disclaimer_national_weekly_data.pdf) and information on [data collection](https://www.ecdc.europa.eu/en/covid-19/data-collection).
 
 ## Horizon and frequency
-#### Horizons
+#### Horizon
 We use horizons of between 1 and 4 weeks ahead, in the ECDC year-week format. You can submit a forecast for any combination of horizons up to 4 weeks ahead.
 
-##### Date format
-Forecast horizons should use the ECDC year-date format. For example, a **1 week ahead** forecast made on Friday 1st January 2021 should cover the seven days including Monday 4th January to Sunday 10th January (_ECDC year-week 2021-01_). A **4 week ahead** forecast made on Friday 1st January would include the period Monday 25 January to Sunday 31st January 2021 (_ECDC year-week 2021-04_).
+###### Date format
+Forecast horizons should use the ECDC year-week format. For example:
+* A **1 week ahead** forecast made on Friday 1st January 2021 should cover the seven days including Monday 4th January to Sunday 10th January (_ECDC year-week 2021-01_)
+* A **4 week ahead** forecast made on Friday 1st January would include the period Monday 25 January to Sunday 31st January 2021 (_ECDC year-week 2021-04_)
 
-Note that _ECDC year-week 2020-53_ covered Monday 28th December to Sunday 3rd January, so _ECDC year-week 2021-01_ started on Monday 4th January. You can find two csv files converting ECDC year-weeks to their start and end dates, and any date to its ECDC year-week, in the [template](https://github.com/epiforecasts/covid19-forecast-hub-europe/tree/main/template) folder.
+Note that _ECDC year-week 2020-53_ covered Monday 28th December to Sunday 3rd January, so _ECDC year-week 2021-01_ started on Monday 4th January. You can find two csv files converting [ECDC year-weeks to their start and end dates](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/template/ecdc_week_to_date.csv), and [any date to its ECDC year-week](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/template/date_to_ecdc_week.csv), in the [template](https://github.com/epiforecasts/covid19-forecast-hub-europe/tree/main/template) folder.
 
 #### Frequency
 Forecasts can be submitted once per week only. Submission can be at any time between Friday (09:00 GMT) and Monday (23:59 GMT).
