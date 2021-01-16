@@ -1,4 +1,4 @@
-Before submitting your first forecast, please get in touch using the [Issues](https://github.com/epiforecasts/covid19-forecast-hub-europe/issues). Let us know your team and for which targets and countries you are planning to forecast.
+Before submitting your first forecast, please get in touch using the [Issues](https://github.com/epiforecasts/covid19-forecast-hub-europe/issues). Let us know your team and for which targets and countries you are planning to forecast. We are looking forward to hearing from as many teams as possible!
 
 The next step is to fork this repository, go to the `data-processed` directory, and create a new sub-directory.
 
