@@ -11,7 +11,7 @@
   * Submission via GitHub
   * Automatic Validation Checks
   * Troubleshooting Pull Requests
-  * Licensing
+  * [Licensing](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Licensing)
 
 #### For developers: Evaluation and ensembling
 * [Forecast evaluation and ensemble building](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Ensembling-and-evaluation)
