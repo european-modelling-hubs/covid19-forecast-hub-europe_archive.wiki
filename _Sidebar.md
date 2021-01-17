@@ -1,4 +1,8 @@
+<div align="center">
+
 #### [Home](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki)
+
+</div>
 
 #### For forecasters: Preparing, forecasting, and submitting
 * [Preparing to submit](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Preparing-to-submit)
