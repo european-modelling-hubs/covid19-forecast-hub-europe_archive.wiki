@@ -52,12 +52,12 @@ Values in the `target` column must be a character (string) and be one of the fol
 
 For the week ahead horizon, we use ECDC year-weeks, which run Monday to Sunday. For example, the first ECDC year-week of 2021 ("2021-01") covers the period Monday 4th January to Sunday 10th January. For a forecast submitted on Sunday 3rd January, the `target` value for a forecast of new cases during ECDC year-week 2021-01 would be "1 wk ahead inc case".
 
-See [targets and horizons](../wiki/Targets-and-horizons) for more detail on ECDC weeks, and [template](../template) for csv files converting between dates and ECDC weeks.
+See [here](../wiki/Targets-and-horizons#date-format) for more detail on ECDC weeks, and the [template](../template) folder for csv files converting between dates and ECDC weeks.
 
 ###### "inc"
 All forecasts should be for the incident (weekly count) number of cases predicted by the model during the week that is N weeks after `forecast_date`.
 
-Predictions for this target will be evaluated compared to the number of new reported cases, as recorded by [ECDC](../wiki/Targets-and-horizons#Truth-data)
+Predictions for this target will be evaluated compared to the number of new reported cases, as recorded by [ECDC](../wiki/Targets-and-horizons#Truth-data).
 
 ##### target_end_date
 Values in the `target_end_date` column must be a date in the format `YYYY-MM-DD`.
@@ -65,7 +65,7 @@ Values in the `target_end_date` column must be a date in the format `YYYY-MM-DD`
 This is the date for the forecast `target` and will be the Sunday at the end of the week time period. We provide a [template csv](../template/ecdc_week_to_date.csv) to convert between an ECDC week and its end date.
 
 ##### location
-Values in the `location` column must be one of the ISO-3 geocodes. We provide a [geocode file](../template) to convert between country names and ISO-3 code, or there are packages that do this such as `countrycode` in R.
+Values in the `location` column must be one of the [ISO-3 geocodes](https://unstats.un.org/unsd/tradekb/knowledgebase/country-code). We provide a [geocode file](../template) to convert between country names and ISO-3 code, or there are packages that do this such as `countrycode` in R.
 
 Please note that when writing geocodes, they should be written in as a character string to preserve any leading zeroes.
 
