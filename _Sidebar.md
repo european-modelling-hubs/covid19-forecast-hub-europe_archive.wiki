@@ -4,7 +4,7 @@
 
 </div>
 
-#### For forecasters: Preparing, forecasting, and submitting
+#### For forecasters
 * [Preparing to submit](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Preparing-to-submit)
   * [Creating a sub-directory](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Creating-a-team-directory)
   * [Meta data](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Meta-data)
@@ -18,6 +18,6 @@
   * Automatic Validation Checks
   * Troubleshooting Pull Requests
 
-#### For developers: Evaluation and ensembling
+#### For developers
 * [Forecast evaluation and ensemble building](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Ensembling-and-evaluation)
 * Creation of an equally weighted ensemble forecast
