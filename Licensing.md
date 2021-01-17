@@ -1,15 +1,20 @@
-We encourage teams to submit a license together with their forecasts and include them in the respective sub-folder of `data-processed`.
+We ask teams to submit a license together with their forecasts.
 
-Some licenses that are being used include the following. You can find templates via the provided links:
 
-* **MIT License**
+If you use a standard license, specify the short form of the license name in the `license` field of the meta data.
 
-https://opensource.org/licenses/MIT
+These are some standard licenses that are being used, with their metadata reference:
 
-* **Apache 2.0**
+* [MIT License](https://opensource.org/licenses/MIT): `mit`
 
-https://www.apache.org/licenses/LICENSE-2.0
+* [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0): `apache-2.0`
 
-* **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC-AT-NC4.0)**
+* [Creative Commons 4.0 International License](https://creativecommons.org/licenses/by/4.0/): `cc-by-4.0`
 
-https://creativecommons.org/licenses/by-nc/4.0/
+* Other accepted licenses and their metadata are [here](https://github.com/reichlab/covid19-forecast-hub/blob/master/code/validation/accepted-licenses.csv)
+
+We encourage teams to submit as a "cc-by-4.0" to allow the broadest possible uses including private vaccine production (which would be excluded by the "cc-by-nc-4.0" license).
+
+If you use a separate license:
+* Include a `LICENSE.txt` file in your `data-processed/team-model` folder
+* Specify "LICENSE.txt" in the `license` field of the [metadata](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Meta-data) file.

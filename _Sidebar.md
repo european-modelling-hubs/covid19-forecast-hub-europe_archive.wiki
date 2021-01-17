@@ -3,7 +3,7 @@
 #### For forecasters: Preparing, forecasting, and submitting
 * [Preparing to submit](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Preparing-to-submit)
   * [Creating a sub-directory](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Creating-a-team-directory)
-  * Meta data
+  * [Meta data](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Meta-data)
   * [Licensing](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Licensing)
 * Forecasting
   * [Targets and horizons](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Targets-and-horizons)
