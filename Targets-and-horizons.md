@@ -1,4 +1,4 @@
-There is no obligation to submit forecasts for all suggested targets or horizons, and it is up to you to decide which you are comfortable forecasting with your model. Please take care when submitting the forecasts to be clear which target and horizon you are using: use the [formatting guide](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki).
+There is no obligation to submit forecasts for all suggested targets or horizons, and it is up to you to decide which you are comfortable forecasting with your model. Please take care when submitting the forecasts to be clear which target and horizon you are using: use this page and the [formatting guide](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Forecast-format).
 
 ## Targets
 #### Targets
@@ -10,10 +10,10 @@ You can submit forecasts for only cases or deaths, or both targets.
 
 We only use **incident** forecasts: the count of new cases or deaths per week. We do not use cumulative (running total) forecasts. This varies from other forecast hubs.
 
-In future we are likely to ask for forecasts of health system burden indicators. 
+In future we are likely to ask for forecasts of health system burden indicators.
 
 #### Truth data
-We evaluate forecasts against [ECDC data](https://www.ecdc.europa.eu/en/geographical-distribution-2019-ncov-cases), and we recommend using this dataset as the basis for forecasts. While ECDC data may in some cases differ slightly from individual national datasets, sharing a common dataset across all forecast models means we can clearly compare the differences between models. 
+We evaluate forecasts against [ECDC data](https://www.ecdc.europa.eu/en/geographical-distribution-2019-ncov-cases), and we recommend using this dataset as the basis for forecasts. While ECDC data may in some cases differ slightly from individual national datasets, sharing a common dataset across all forecast models means we can clearly compare the differences between models.
 
 * Data are available to [download here](https://www.ecdc.europa.eu/en/publications-data/data-national-14-day-notification-rate-covid-19)
 * Use the `weekly_count` variable for incident cases or deaths

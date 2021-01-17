@@ -11,7 +11,7 @@
   * [Licensing](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Licensing)
 * Forecasting
   * [Targets and horizons](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Targets-and-horizons)
-  * Forecast format
+  * [Forecast format](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Forecast-format)
   * Checking your submission in Python or R
 * Submitting
   * Submission via GitHub
