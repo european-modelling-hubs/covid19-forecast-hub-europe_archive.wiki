@@ -33,7 +33,7 @@ Forecast horizons should use the ECDC year-week format. For example:
 Note that _ECDC year-week 2020-53_ covered Monday 28th December to Sunday 3rd January, so _ECDC year-week 2021-01_ started on Monday 4th January. You can find two csv files converting [ECDC year-weeks to their start and end dates](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/template/ecdc_week_to_date.csv), and [any date to its ECDC year-week](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/template/date_to_ecdc_week.csv), in the [template](https://github.com/epiforecasts/covid19-forecast-hub-europe/tree/main/template) folder.
 
 #### Frequency
-Forecasts can be submitted once per week only. Submission can be at any time between Friday (09:00 GMT) and Monday (23:59 GMT).
+Forecasts can be submitted once per week only. Submission can be at any time between Thursday and Monday (23:59 GMT).
 
 ## Location
 You can submit a forecast for a single country, or any combination of the 26 EU nations and the UK.
