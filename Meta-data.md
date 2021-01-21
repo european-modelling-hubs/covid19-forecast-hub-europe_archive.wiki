@@ -1,5 +1,3 @@
-# Metadata
-
 Each model is required to have metadata stored in a text file. 
 
 The text file should be named `metadata-team-model.txt` and saved in your team sub-directory of `data-processed`.
