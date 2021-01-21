@@ -19,7 +19,7 @@ We evaluate forecasts against [ECDC data](https://www.ecdc.europa.eu/en/geograph
 * Use the `weekly_count` variable for incident cases or deaths
 * Data are reported by week, defined in ECDC year-week format
 
-ECDC data are collected between Monday and Wednesday for the whole of the preceding week and published on Thursdays. For example, new cases and deaths between Monday 4th January 2021 to Sunday 10th January were reported as the first ECDC week of 2021 (Week 2021-01). Data for that week was first published on the following Thursday 14th January. The ECDC provide a [data dictionary](https://www.ecdc.europa.eu/sites/default/files/documents/2021-01-13_Variable_Dictionary_and_Disclaimer_national_weekly_data.pdf) and information on [data collection](https://www.ecdc.europa.eu/en/covid-19/data-collection).
+ECDC data are collected between Monday and Wednesday for the whole of the preceding week and published on Thursdays. For example, new cases and deaths between Monday 4th January 2021 to Sunday 10th January were reported as the first ECDC week of 2021 (Week 2021-01). Data for that week was first published on the following Thursday 14th January. The ECDC provide a [data dictionary](https://www.ecdc.europa.eu/sites/default/files/documents/2021-01-13_Variable_Dictionary_and_Disclaimer_national_weekly_data.pdf), information on [data collection](https://www.ecdc.europa.eu/en/covid-19/data-collection), and more detail on [individual country datasets](https://covid19-surveillance-report.ecdc.europa.eu/#5_Surveillance_system_description).
 
 ## Horizon and frequency
 #### Horizon
