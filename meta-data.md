@@ -1,11 +1,12 @@
 # Metadata
 
-Each model is required to have metadata stored in a text file. This should be written in
-[yaml format](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html), copying the below structure.
-e.g. [see this metadata file](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-processed/JHU_IDD-CovidSP/metadata-JHU_IDD-CovidSP.txt).
-This file describes each of the variables (keys) in the yaml document.
-Please order the variables in this order.
+Each model is required to have metadata stored in a text file. 
 
+The text file should be named `metadata-team-model.txt` and saved in your team sub-directory of `data-processed`.
+
+This should be written in [yaml format](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html) (i.e. `key: value`), copying the below structure. This file describes each of the variables (keys) in the yaml document. Please order the variables in this order.
+
+Here is an [example metadata file](../../template/metadata-JHU_IDD-CovidSP.txt).
 
 ## Required variables
 
@@ -34,8 +35,7 @@ A url to a website that has additional data about your model.
 We encourage teams to submit the most user-friendly version of your
 model, e.g. a dashboard, or similar, that displays your model forecasts.
 
-If you only have a more technical site, e.g. github repo,
-please include that link here.
+If you only have a more technical site, e.g. github repo, please include that link here.
 
 
 ### license
@@ -48,16 +48,13 @@ We encourage teams to submit as a "cc-by-4.0" to allow the broadest possible use
 
 Upon initial submission this field should be one of “primary”, “proposed” or “other”. For teams submitting only one model, this should be “primary”. For each team, only one model can be designated as “primary”.
 
-* *Primary* means the model will be scored in evaluations, eligible for inclusion
-in the [ensemble](https://github.com/reichlab/covid19-forecast-hub/tree/master/data-processed/COVIDhub-ensemble),
-and [visualized](https://viz.covid19forecasthub.org/).
+* *Primary* means the model will be scored in evaluations, eligible for inclusion in the ensemble, and visualized.
 
 * *Proposed* means the team would like the model to be considered as a "secondary" model rather than an "other" model.
   * The Hub team will determine whether the model's methodology is distinct enough that the model should be included in the ensemble, in which case the model will get the "secondary" designation.
   * If the methodology is not distinct enough, e.g. it differs from the primary model by setting certain parameters to specific values, then the model will be designated as "other".
 
-* *Secondary* means the forecasts will be [visualized](https://viz.covid19forecasthub.org/) and eligible for inclusion
-in the [ensemble](https://github.com/reichlab/covid19-forecast-hub/tree/master/data-processed/COVIDhub-ensemble), but will not be scored in evaluations.
+* *Secondary* means the forecasts will be visualized and eligible for inclusion in the ensemble, but will not be scored in evaluations.
 
 * *Other* means the forecasts will not be visualized, included in the ensemble, nor scored in evaluations.
 
