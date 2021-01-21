@@ -8,9 +8,7 @@ Each forecast file within the subdirectory should have the following name format
 `YYYY-MM-DD-team-model.csv`
 
 ##### Forecast date
-The date YYYY-MM-DD is the forecast date. This is the date on which the submitted forecast was available. This will typically be the date on which the computation finishes running and produces the standard formatted file.
-
-The forecast date for a file should be either the date on which the file was submitted to the repository or the previous day.
+The date YYYY-MM-DD is the forecast date. This should be the last day of the submission period (Monday).
 
 ##### team-model
 The `team` and `model` in this file name must match the name of the `data-processed` directory this file is in.
@@ -21,7 +19,7 @@ The csv file must be contain only the following columns (in any order). No addit
 
 | column | column type | description |
 | -------- | -------- | ------- |
-| [`forecast_date`](#forecast-date) | date | Date as **YYYY-MM-DD** on which the submitted forecast was available |
+| [`forecast_date`](#forecast-date) | date | Date as **YYYY-MM-DD**, last day (Monday) of submission window |
 | [`scenario`](#scenario) | string | One of "**forecast**" or "**scenario**". We expect most teams will use "forecast" |
 | [`target`](#target) | string | "**_#_ wk ahead inc case**" or "**_#_ wk ahead inc death**" where _#_ is between 1 and 4 |
 | [`target_end_date`](#target-end-date) | date | Date as **YYYY-MM-DD**, the last day (Sunday) of the target week |
