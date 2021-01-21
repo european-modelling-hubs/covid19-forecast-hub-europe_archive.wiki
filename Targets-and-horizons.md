@@ -36,6 +36,6 @@ Note that _ECDC year-week 2020-53_ covered Monday 28th December to Sunday 3rd Ja
 Forecasts can be submitted once per week only. Submission can be at any time between Thursday and Monday (23:59 GMT).
 
 ## Location
-You can submit a forecast for a single country, or any combination of the 27 EU nations and the UK. We use [ISO-2](../wiki/Forecast-format#location) codes to identify countries.
+You can submit a forecast for a single country, or any combination of the 27 EU nations and the UK. We use [ISO-3](../wiki/Forecast-format#location) codes to identify countries.
 
 Currently we do not accept sub-national forecasts. Sub-national country datasets can be incompatible with each over and over time, making comparisons between forecasts unclear.
