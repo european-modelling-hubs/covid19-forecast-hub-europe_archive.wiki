@@ -1,5 +1,3 @@
-# Submitting using Github website
-
 *The following is an adapted version of [materials](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki) provided by the Germany/Poland Forecast Hub under the MIT license*
 
 As an external contributor you cannot upload files directly. Instead, you need to create a fork and submit your files via a pull request. This will also trigger our validation scripts to check the data format.
