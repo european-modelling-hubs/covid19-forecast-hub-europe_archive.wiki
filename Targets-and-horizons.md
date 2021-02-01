@@ -24,6 +24,7 @@ We evaluate forecasts against [John Hopkins University data](https://github.com/
 Note there are some differences between the format of the JHU data and what we require in a forecast.
 * **Spatial unit:** Subnational data are available in some countries, but we require national-level forecasts.
 * **Time unit:** Data are reported daily, but we require [weekly](#Date-format) forecasts.
+* **Counts:** JHU data are cumulative, but we require a forecast of the new (incident) count over the time horizon of each target.
 * **Values:** JHU data may in some cases differ slightly from individual national datasets. We still recommend using JHU data in forecasting so that we share a common dataset with which to compare across models.
 
 
