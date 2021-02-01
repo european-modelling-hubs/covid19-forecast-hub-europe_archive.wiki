@@ -12,11 +12,11 @@
 * Forecasting
   * [Targets and horizons](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Targets-and-horizons)
   * [Forecast format](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Forecast-format)
-  * Checking your submission
+  * [Checking your submission](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Check-submission)
 * Submitting
-  * Submission via GitHub
-  * Automatic Validation Checks
-  * Troubleshooting
+  * [Submitting using GitHub website](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Submission-via-website)
+  * [Submitting using Github command line](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Submission-via-command-line)
+  * [Troubleshooting](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Troubleshooting-pull-requests)
 
 #### For developers
 * [Forecast evaluation and ensemble building](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Ensembling-and-evaluation)
