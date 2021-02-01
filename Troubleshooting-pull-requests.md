@@ -1,5 +1,3 @@
-# Troubleshooting Pull Requests
-
 *The following is an adapted version of [materials](https://github.com/reichlab/covid19-forecast-hub/wiki/Troubleshooting-Pull-Requests) provided by the US Forecast Hub under the MIT license*
 
 1. Create a Pull Request using the Github [command line](./Submission-via-command-line) or [website](./Submission-via-website).
