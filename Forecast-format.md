@@ -48,9 +48,7 @@ Values in the `target` column must be a character (string) and be one of the fol
 ###### "_#_ wk ahead"
 "_#_" should be a number between 1 and 4.
 
-For the week ahead horizon, we use ECDC year-weeks, which run Monday to Sunday. For example, the first ECDC year-week of 2021 ("2021-01") covers the period Monday 4th January to Sunday 10th January. For a forecast submitted on Sunday 3rd January, the `target` value for a forecast of new cases during ECDC year-week 2021-01 would be "1 wk ahead inc case".
-
-See [here](../wiki/Targets-and-horizons#date-format) for more detail on ECDC weeks, and the [template](../template) folder for csv files converting between dates and ECDC weeks.
+For the week ahead horizon, we use Epidemiological Weeks (EW) defined by the [US CDC](https://wwwn.cdc.gov/nndss/document/MMWR_Week_overview.pdf). Each week starts on Sunday and ends on Saturday. See [here](../wiki/Targets-and-horizons#date-format) for more detail on EW weeks, and the [template](../template) folder for csv files converting between dates and EW weeks.
 
 ###### "inc"
 All forecasts should be for the incident (weekly count) number of cases predicted by the model during the week that is N weeks after `forecast_date`.

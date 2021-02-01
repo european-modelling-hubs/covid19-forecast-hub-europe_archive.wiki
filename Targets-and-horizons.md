@@ -13,27 +13,46 @@ We only use **incident** forecasts: the count of new cases or deaths per week. W
 In future we are likely to ask for forecasts of health system burden indicators.
 
 #### Truth data
-We evaluate forecasts against [ECDC data](https://www.ecdc.europa.eu/en/geographical-distribution-2019-ncov-cases), and we recommend using this dataset as the basis for forecasts. While ECDC data may in some cases differ slightly from individual national datasets, sharing a common dataset across all forecast models means we can clearly compare the differences between models.
+We evaluate forecasts against [John Hopkins University data](https://github.com/CSSEGISandData/COVID-19), and we recommend using this dataset as the basis for forecasts.
 
-* Data are available to [download here](https://www.ecdc.europa.eu/en/publications-data/data-national-14-day-notification-rate-covid-19)
-* Use the `weekly_count` variable for incident cases or deaths
-* Data are reported by week, defined in ECDC year-week format
+* Data are available to [download here](https://github.com/CSSEGISandData/COVID-19/tree/master/csse_covid_19_data/csse_covid_19_time_series).
+  - Incident cases by country and day are stored in: `time_series_covid19_confirmed_global.csv`
+  - Incident deaths by country and day are stored in: `time_series_covid19_deaths_global.csv`
+* We also download the data into this repository, saved in [data-truth](https://github.com/epiforecasts/covid19-forecast-hub-europe/data-truth).
+* JHU also provide [country metadata](https://github.com/CSSEGISandData/COVID-19/blob/master/csse_covid_19_data/UID_ISO_FIPS_LookUp_Table.csv), including population counts and ISO-3 codes.
 
-ECDC data are collected between Monday and Wednesday for the whole of the preceding week and published on Thursdays. For example, new cases and deaths between Monday 4th January 2021 to Sunday 10th January were reported as the first ECDC week of 2021 (Week 2021-01). Data for that week was first published on the following Thursday 14th January. The ECDC provide a [data dictionary](https://www.ecdc.europa.eu/sites/default/files/documents/2021-01-13_Variable_Dictionary_and_Disclaimer_national_weekly_data.pdf), information on [data collection](https://www.ecdc.europa.eu/en/covid-19/data-collection), and more detail on [individual country data](https://covid19-surveillance-report.ecdc.europa.eu/#5_Surveillance_system_description).
+Note there are some differences between the format of the JHU data and what we require in a forecast.
+* **Spatial unit:** Subnational data are available in some countries, but we require national-level forecasts.
+* **Time unit:** Data are reported daily, but we require [weekly](#Date-format) forecasts.
+* **Values:** JHU data may in some cases differ slightly from individual national datasets. We still recommend using JHU data in forecasting so that we share a common dataset with which to compare across models.
+
 
 ## Horizon and frequency
 #### Horizon
-We use horizons of between 1 and 4 weeks ahead, in the ECDC year-week format. You can submit a forecast for any combination of horizons up to 4 weeks ahead.
+We use horizons of between 1 and 4 weeks ahead. You can submit a forecast for any combination of horizons up to 4 weeks ahead.
 
-###### Date format
-Forecast horizons should use the ECDC year-week format. For example:
-* A **1 week ahead** forecast made on Friday 1st January 2021 should cover the seven days including Monday 4th January to Sunday 10th January (_ECDC year-week 2021-01_)
-* A **4 week ahead** forecast made on Friday 1st January would include the period Monday 25 January to Sunday 31st January 2021 (_ECDC year-week 2021-04_)
+##### Date format
+Forecast horizons should use the Epidemiological Week (EW) format, defined by the [US CDC](https://wwwn.cdc.gov/nndss/document/MMWR_Week_overview.pdf). Each week starts on Sunday and ends on Saturday.  For example:
+* A **1 week ahead** case forecast submitted on Monday 4th January 2021 should cover the seven days including Sunday 3rd January to Saturday 9th January. In this example, the forecast file would include:
+  - `forecast_date = "2021-01-04"`
+  - `target = "1 wk ahead inc case"`
+  -  `target_end_date = "2021-01-09"`
+* A **4 week ahead** case forecast submitted on Monday 4th January would include the period Sunday 24th January to Saturday 30th January 2021. In this example:
+  - `forecast_date = "2021-01-04"`
+  - `target = "4 wk ahead inc case"`
+  -  `target_end_date = "2021-01-30"`
 
-Note that _ECDC year-week 2020-53_ covered Monday 28th December to Sunday 3rd January, so _ECDC year-week 2021-01_ started on Monday 4th January. You can find two csv files converting [ECDC year-weeks to their start and end dates](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/template/ecdc_week_to_date.csv), and [any date to its ECDC year-week](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/template/date_to_ecdc_week.csv), in the [template](https://github.com/epiforecasts/covid19-forecast-hub-europe/tree/main/template) folder.
+Note that weeks start on a Sunday, but we typically require submission on the Monday of that week.
+
+Date conversion helpers include:
+* Packages in R: [lubridate](https://lubridate.tidyverse.org/reference/week.html), [MMWRweek](https://cran.r-project.org/web/packages/MMWRweek/)
+* Packages in Python: [pymmwr](https://pypi.org/project/pymmwr/), [epiweeks](https://pypi.org/project/epiweeks/)
+* We provide a [csv template](https://github.com/epiforecasts/covid19-forecast-hub-europe/tree/main/template) with the start and end dates for one-week-ahead forecasts at the respective forecast dates (which we assume to be Mondays, in line with the weekly submission deadlines)
 
 #### Frequency
-Forecasts can be submitted once per week only. Submission can be at any time between Thursday and Monday (23:59 GMT).
+Forecasts can be submitted once per week only.
+* Submission can be at any time between Thursday and Monday (23:59 GMT).
+* We recommend submitting on a Monday: this is also the `forecast_date`.
 
 ## Location
 You can submit a forecast for a single country, or any combination of the 27 EU nations and the UK. We use [ISO-3](../wiki/Forecast-format#location) codes to identify countries.
