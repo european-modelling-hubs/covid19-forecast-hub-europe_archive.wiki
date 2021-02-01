@@ -1,5 +1,3 @@
-# Submission using Github command line
-
 To ensure a standardized data format across all participating teams, new forecast data has to be submitted using pull requests from a forked version of this repository.
 1. [Fork](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) the epiforecasts/covid19-forecast-hub-europe repository using the  **Fork** button in the top right corner.
 2. Commit your forecasts/changes to your forked respository via the usual commands in the command line.
