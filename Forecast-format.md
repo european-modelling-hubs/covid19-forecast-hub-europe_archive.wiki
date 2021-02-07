@@ -20,7 +20,7 @@ The csv file must be contain only the following columns (in any order). No addit
 | column | column type | description |
 | -------- | -------- | ------- |
 | [`forecast_date`](#forecast-date) | date | Date as **YYYY-MM-DD**, last day (Monday) of submission window |
-| [`scenario`](#scenario) | string | One of "**forecast**" or "**scenario**". We expect most teams will use "forecast" |
+| [`scenario_id`](#scenario) | string | One of "**forecast**" or a specified "**scenario ID**". We expect most teams will use "forecast" |
 | [`target`](#target) | string | "**_#_ wk ahead inc case**" or "**_#_ wk ahead inc death**" where _#_ is between 1 and 4 |
 | [`target_end_date`](#target-end-date) | date | Date as **YYYY-MM-DD**, the last day (Sunday) of the target week |
 | [`location`](#location) | string | An **ISO-3** country code |
@@ -32,12 +32,14 @@ The csv file must be contain only the following columns (in any order). No addit
 ##### forecast_date
 This should correspond with the date in the filename: see [above](#Forecast-date).
 
-##### scenario
+##### scenario_id
 This identifies whether a model is predicting a forecast, or using a scenario. The value of `scenario` should be one of:
 - **forecast**
-- **scenario**
+- [**scenario ID**](../wiki/Scenarios)
 
 We expect that most teams will be submitting forecasts and will set all values of this column to "forecast".
+
+With the ECDC, we are developing scenarios around vaccination and immunity. See [scenarios](../wiki/Scenarios) for details.
 
 ##### target
 Values in the `target` column must be a character (string) and be one of the following specific targets:

@@ -1,4 +1,8 @@
-There is no obligation to submit forecasts for all suggested targets or horizons, and it is up to you to decide which you are comfortable forecasting with your model. Please take care when submitting the forecasts to be clear which target and horizon you are using: use this page and the [formatting guide](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Forecast-format).
+There is no obligation to submit forecasts for all suggested targets or horizons, and it is up to you to decide which you are comfortable forecasting with your model.
+
+In addition to forecasts, we are also preparing [scenarios](../wiki/Scenarios) with which to model long term vaccination and immunity.
+
+Please take care when submitting the forecasts to be clear which target and horizon you are using: use this page and the [formatting guide](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Forecast-format).
 
 ## Targets
 #### Targets
