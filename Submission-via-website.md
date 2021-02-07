@@ -7,7 +7,7 @@ Here we guide you through the process of submitting forecasts using the GitHub w
 If you've already commited your submission folder and want to add a new forecast, see [Subsequent Submissions](#Subsequent-Submissions).
 
 ##### Fork the repository
-1. Go to https://github.com/KITmetricslab/covid19-forecast-hub-de and click on `Fork` in the top right corner:
+1. Go to https://github.com/epiforecasts/covid19-forecast-hub-europe and click on `Fork` in the top right corner:
 ![fork](https://user-images.githubusercontent.com/25206417/82995308-b7f73900-a003-11ea-9be6-0143d632f72e.JPG)
 
 This will create your personal copy of the repository. You can always come back to your fork by clicking on the `Fork` button.
