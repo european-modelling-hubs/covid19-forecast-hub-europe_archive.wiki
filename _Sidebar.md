@@ -18,6 +18,8 @@
   * [Submitting using GitHub website](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Submission-via-website)
   * [Submitting using Github command line](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Submission-via-command-line)
   * [Troubleshooting](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Troubleshooting-pull-requests)
+* Other
+  * [Transitioning from the German/Polish COVID19 Forecast Hub](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Transitioning-from-the-German-Polish-COVID19-Forecast-Hub)
 
 #### For developers
 * [Forecast evaluation and ensemble building](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Ensembling-and-evaluation)
