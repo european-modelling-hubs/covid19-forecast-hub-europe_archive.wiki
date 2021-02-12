@@ -33,7 +33,7 @@ The csv file must be contain only the following columns (in any order). No addit
 This should correspond with the date in the filename: see [above](#Forecast-date).
 
 ##### scenario_id
-This identifies whether a model is predicting a forecast, or using a scenario. The value of `scenario` should be one of:
+This identifies whether a model is predicting a forecast, or using a scenario. The value of `scenario_id` should be a character (string) and one of:
 - **"forecast"**
 - a valid [**scenario ID**](../wiki/Scenarios)
 
@@ -44,8 +44,8 @@ With the ECDC, we are developing scenarios around vaccination and immunity. See 
 ##### target
 Values in the `target` column must be a character (string) and be one of the following specific targets:
 
-- **_#_ wk ahead inc case**
-- **_#_ wk ahead inc death**
+- **"_#_ wk ahead inc case"**
+- **"_#_ wk ahead inc death"**
 
 ###### "_#_ wk ahead"
 "_#_" should be a number between 1 and 4.
@@ -91,4 +91,4 @@ If `type` is “point”, the `quantile` column value should be set to “NA”.
 
 ##### value
 - For a “point” prediction, `value` is simply the value of that point prediction for the `target` and `location` associated with that row.
-- For a “quantile” prediction, `value` is the inverse of the cumulative distribution function (CDF) for the `target`, `location`, and `quantile` associated with that row
+- For a “quantile” prediction, `value` is the inverse of the cumulative distribution function (CDF) for the `target`, `location`, and `quantile` associated with that row.
