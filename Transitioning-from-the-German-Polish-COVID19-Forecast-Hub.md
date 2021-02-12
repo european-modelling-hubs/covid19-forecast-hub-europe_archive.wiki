@@ -12,7 +12,7 @@ What changes:
 * The authoritative **truth data source is JHU**.
 * Forecasts need to be submitted in a **single file per submission date** (pooling over countries and targets), the naming convention being `YYYY-mm-dd-team_name-model_name.csv`.
 * Use of rows with `type = "observed"` has been deprecated as there is only one truth data source. Including them will cause validation checks to fail.
-* An **(optional) additional column** called `scenario_id` can to be included. If included, this needs to be set to `"forecast"` in all rows for short-term forecasts. Other scenarios (e.g., on vaccination strategies) may be added in the future.
+* An **(optional) additional column** called `scenario_id` can be included. If included, this needs to be set to `"forecast"` in all rows for short-term forecasts. Other scenarios (e.g., on vaccination strategies) may be added in the future.
 * **Only incidence targets** are addressed (`"k wk ahead inc death"` and `"k wk ahead inc case"`).
 * At least in the beginning **only national level forecasts** are accepted (i.e. no Bundesländer and voivodeships).
 * **Location codes** have been changed to [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2). This means you need to use `"DE"` for Germany and `"PL"` for Poland.
