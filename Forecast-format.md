@@ -34,8 +34,8 @@ This should correspond with the date in the filename: see [above](#Forecast-date
 
 ##### scenario_id
 This identifies whether a model is predicting a forecast, or using a scenario. The value of `scenario` should be one of:
-- **forecast**
-- [**scenario ID**](../wiki/Scenarios)
+- **"forecast"**
+- a valid [**scenario ID**](../wiki/Scenarios)
 
 We expect that most teams will be submitting forecasts and will set all values of this column to "forecast".
 
