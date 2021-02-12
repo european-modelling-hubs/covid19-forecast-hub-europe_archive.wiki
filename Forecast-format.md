@@ -8,7 +8,7 @@ Each forecast file within the subdirectory should have the following name format
 `YYYY-MM-DD-team-model.csv`
 
 ##### Forecast date
-The date YYYY-MM-DD is the forecast date. This should be the last day of the submission period (Monday).
+The date `YYYY-MM-DD` is the forecast date. This should be the last day of the submission period (Monday).
 
 ##### team-model
 The `team` and `model` in this file name must match the name of the `data-processed` directory this file is in.
