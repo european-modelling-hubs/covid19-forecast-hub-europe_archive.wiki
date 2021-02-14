@@ -14,7 +14,7 @@ Each sub-directory should contain:
 * Forecasts
 
 ### Metadata
-Participating teams must provide a metadata file (see [template](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki)), including some information about the team and methods. The metadata file should be named similarly to your sub-directory:
+Participating teams must provide a [metadata file](see [template](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Metadata), including some information about the team and methods. The metadata file should be named similarly to your sub-directory:
 
 `metadata-team-model.txt`
 
