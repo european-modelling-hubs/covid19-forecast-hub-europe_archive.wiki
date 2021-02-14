@@ -35,7 +35,7 @@ Note there are some differences between the format of the JHU data and what we r
 
 ## Horizon and frequency
 #### Horizon
-We use horizons of between 1 and 4 weeks ahead. You can submit a forecast for any combination of horizons up to 4 weeks ahead.
+For forecasts, we focus horizons of between 1 and 4 weeks ahead. Teams can submit forecasts for any combination of horizons up to 20 weeks ahead but caution that teams should only submit forecasts for horizons that they are happy to be compared to truth data, i.e taken as true predictions. We suggest that teams focus on the period up to 4 weeks ahead.
 
 ##### Date format
 Forecast horizons should use the Epidemiological Week (EW) format, defined by the [US CDC](https://wwwn.cdc.gov/nndss/document/MMWR_Week_overview.pdf). Each week starts on Sunday and ends on Saturday.  For example:
