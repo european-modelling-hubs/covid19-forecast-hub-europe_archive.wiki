@@ -30,6 +30,7 @@ Note there are some differences between the format of the JHU data and what we r
 * **Time unit:** Data are reported daily, but we require [weekly](#Date-format) forecasts.
 * **Counts:** JHU data are cumulative, but we require a forecast of the new (incident) count over the time horizon of each target.
 * **Values:** JHU data may in some cases differ slightly from individual national datasets. We still recommend using JHU data in forecasting so that we share a common dataset with which to compare across models.
+* **Location codes:** JHU uses ISO-3 codes whereas we use ISO-2 codes. For conversion between the two, you can consult our [template](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/template/locations_eu.csv) or, if using R, the [countrycode package](https://cran.r-project.org/web/packages/countrycode/index.html).
 
 
 ## Horizon and frequency
