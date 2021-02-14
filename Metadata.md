@@ -12,7 +12,7 @@ The name of your team that is less than 50 characters.
 ### model_name
 The name of your model that is less than 50 characters.
 
-### team_model
+### model_abbr
 This is for uniquely identifying your team and model in our system, and should be the name of your sub-directory in `data-processed`.
 
 This should be a short name for your team and model that is less than 30 alphanumeric characters. This must be in the format of `[team]-[model]`, where each of `[team]` and `[model]` are text strings that are less than 15 alphanumeric characters that do not include a hyphen or whitespace. An example of a valid team-model name is `UMass-MechBayes` or `UCLA-SuEIR`.
