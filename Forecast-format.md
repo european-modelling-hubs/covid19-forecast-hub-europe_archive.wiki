@@ -71,7 +71,7 @@ Values in the `type` column are one of
 -  **“point”**
 -  **“quantile”**
 
-This value indicates whether that row corresponds to a point forecast or a quantile forecast. Point forecasts are used in visualization, while quantile forecasts are used in visualization and in ensemble construction.
+This value indicates whether that row corresponds to a point forecast or a quantile forecast. Point forecasts are used in visualization, while quantile forecasts are used in visualization and in ensemble construction. Both are considered in the evaluation.
 
 Forecasts must include exactly 1 “point” forecast for  each unique combination of `location` and `target` (1 to 4 week ahead incident cases or deaths).
 
