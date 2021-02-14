@@ -1,7 +1,7 @@
 # Ensembling
 We plan to create a weekly ensemble of valid submitted forecasts. 
 
-This wiki page should include:
+This wiki page will eventually include:
 
 ### Inclusion criteria
 ...
