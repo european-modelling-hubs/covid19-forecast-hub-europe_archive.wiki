@@ -65,7 +65,7 @@ characters.
 
 ## Optional
 
-### institional_affil
+### institutional_affil
 
 University or company names, if relevant.
 
