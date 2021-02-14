@@ -21,7 +21,7 @@ The csv file must be contain only the following columns (in any order). No addit
 | -------- | -------- | ------- |
 | [`forecast_date`](#forecast-date) | date | Date as **YYYY-MM-DD**, last day (Monday) of submission window |
 | Optional: [`scenario_id`](#scenario_id) | string | One of "**forecast**" or a specified "**scenario ID**". If this column is not included it will be assumed that its value is "forecast" for all rows |
-| [`target`](#target) | string | "**_#_ wk ahead inc case**" or "**_#_ wk ahead inc death**" where _#_ is between 1 and 4 |
+| [`target`](#target) | string | "**_#_ wk ahead inc case**" or "**_#_ wk ahead inc death**" where _#_ is usually between 1 and 4 |
 | [`target_end_date`](#target-end-date) | date | Date as **YYYY-MM-DD**, the last day (Saturday) of the target week |
 | [`location`](#location) | string | An **ISO-2** country code |
 | [`type`](#type) | string | One of **"point"** or **"quantile"**|
@@ -48,7 +48,7 @@ Values in the `target` column must be a character (string) and be one of the fol
 - **"_#_ wk ahead inc death"**
 
 ###### "_#_ wk ahead"
-"_#_" should be a number between 1 and 4.
+"_#_" will usually be a number between 1 and 4.
 
 For the week ahead horizon, we use Epidemiological Weeks (EW) defined by the [US CDC](https://wwwn.cdc.gov/nndss/document/MMWR_Week_overview.pdf). Each week starts on Sunday and ends on Saturday. See [here](../wiki/Targets-and-horizons#date-format) for more detail on EW weeks, and the [template file](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/template/date-to-epiweek.csv) for csv files converting between dates and EW weeks.
 
@@ -73,7 +73,7 @@ Values in the `type` column are one of
 
 This value indicates whether that row corresponds to a point forecast or a quantile forecast. Point forecasts are used in visualization, while quantile forecasts are used in visualization and in ensemble construction. Both are considered in the evaluation.
 
-Forecasts must include exactly 1 “point” forecast for  each unique combination of `location` and `target` (1 to 4 week ahead incident cases or deaths).
+Forecasts must include exactly 1 “point” forecast for each unique combination of `location` and `target` (usually 1 to 4 week ahead incident cases or deaths).
 
 ##### quantile
 For quantile forecasts, this value indicates the quantile for the `value` in this row, in the format "0.###"". Teams should provide the following 23 quantiles:
