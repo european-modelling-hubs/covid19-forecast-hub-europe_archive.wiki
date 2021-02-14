@@ -81,7 +81,7 @@ One or more twitter handles (without the @) separated by commas.
 
 ### data_inputs
 
-A description of the data sources used to inform the model and the truth data targeted by model forecasts. For example, sources might include [Google mobility](https://www.google.com/covid19/mobility/), and we usually expect target data to include [ECDC data](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Targets-and-horizons#truth-data).
+A description of the data sources used to inform the model and the truth data targeted by model forecasts. For example, sources might include [Google mobility](https://www.google.com/covid19/mobility/), and we usually expect target data to include [JHU data](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Targets-and-horizons#truth-data).
 
 An example description could be:
 
