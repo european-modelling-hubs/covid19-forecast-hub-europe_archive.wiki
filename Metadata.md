@@ -2,9 +2,7 @@ Each model is required to have metadata stored in a text file.
 
 The text file should be named `metadata-team-model.txt` and saved in your team sub-directory of `data-processed`.
 
-This should be written in [yaml format](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html) (i.e. `key: value`), copying the below structure. This file describes each of the variables (keys) in the yaml document. Please order the variables in this order.
-
-Here is an [example metadata file](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/data-processed/LANL-GrowthRate/metadata-LANL-GrowthRate.txt).
+This should be written in [yaml format](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html) (i.e. `key: value`), copying the below structure. This file describes each of the variables (keys) in the yaml document. Please order the variables in this order. You can consult an [example metadata file](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/data-processed/LANL-GrowthRate/metadata-LANL-GrowthRate.txt) for further guidance.
 
 ## Required variables
 
