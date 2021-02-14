@@ -7,8 +7,8 @@ Please take care when submitting the forecasts to be clear which target and hori
 ## Targets
 #### Targets
 We are currently focused on two forecast targets:
-* **Weekly new Covid-19 cases**
-* **Weekly new Covid-19 deaths**
+* **Weekly new COVID-19 cases**
+* **Weekly new COVID-19 deaths**
 
 You can submit forecasts for only cases or deaths, or both targets.
 
