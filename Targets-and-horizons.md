@@ -53,7 +53,7 @@ Note that weeks start on a Sunday, but we typically require submission on the Mo
 Date conversion helpers include:
 * Packages in R: [lubridate](https://lubridate.tidyverse.org/reference/week.html), [MMWRweek](https://cran.r-project.org/web/packages/MMWRweek/)
 * Packages in Python: [pymmwr](https://pypi.org/project/pymmwr/), [epiweeks](https://pypi.org/project/epiweeks/)
-* We provide a [csv template](https://github.com/epiforecasts/covid19-forecast-hub-europe/tree/main/template) with the start and end dates for one-week-ahead forecasts at the respective forecast dates (which we assume to be Mondays, in line with the weekly submission deadlines)
+* We provide a [csv template](https://github.com/epiforecasts/covid19-forecast-hub-europe/tree/main/template/forecast-dates.csv) with the start and end dates for one-week-ahead forecasts at the respective forecast dates (which we assume to be Mondays, in line with the weekly submission deadlines)
 
 #### Frequency
 Forecasts can be submitted once per week only.
@@ -61,6 +61,6 @@ Forecasts can be submitted once per week only.
 * We recommend submitting on a Monday: this is also the `forecast_date`.
 
 ## Location
-You can submit a forecast for a single country, or any combination of the 27 EU nations and the UK. We use [ISO-3](../wiki/Forecast-format#location) codes to identify countries.
+You can submit a forecast for a single country, or any combination of the 27 EU nations and the UK. We use [ISO-2](../wiki/Forecast-format#location) codes to identify countries.
 
 Currently we do not accept sub-national forecasts. Sub-national country datasets can be incompatible with each over and over time, making comparisons between forecasts unclear.
