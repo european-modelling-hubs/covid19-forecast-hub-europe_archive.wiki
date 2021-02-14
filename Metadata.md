@@ -4,7 +4,7 @@ The text file should be named `metadata-team-model.txt` and saved in your team s
 
 This should be written in [yaml format](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html) (i.e. `key: value`), copying the below structure. This file describes each of the variables (keys) in the yaml document. Please order the variables in this order.
 
-Here is an [example metadata file](../../data-processed/LANL-GrowthRate/metadata-LANL-GrowthRate.txt).
+Here is an [example metadata file](../data-processed/LANL-GrowthRate/metadata-LANL-GrowthRate.txt).
 
 ## Required variables
 
