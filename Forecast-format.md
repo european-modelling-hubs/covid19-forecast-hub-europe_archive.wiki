@@ -50,7 +50,7 @@ Values in the `target` column must be a character (string) and be one of the fol
 ###### "_#_ wk ahead"
 "_#_" should be a number between 1 and 4.
 
-For the week ahead horizon, we use Epidemiological Weeks (EW) defined by the [US CDC](https://wwwn.cdc.gov/nndss/document/MMWR_Week_overview.pdf). Each week starts on Sunday and ends on Saturday. See [here](../wiki/Targets-and-horizons#date-format) for more detail on EW weeks, and the [template](../template) folder for csv files converting between dates and EW weeks.
+For the week ahead horizon, we use Epidemiological Weeks (EW) defined by the [US CDC](https://wwwn.cdc.gov/nndss/document/MMWR_Week_overview.pdf). Each week starts on Sunday and ends on Saturday. See [here](../wiki/Targets-and-horizons#date-format) for more detail on EW weeks, and the [template file](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/template/date-to-epiweek.csv) for csv files converting between dates and EW weeks.
 
 ###### "inc"
 All forecasts should be for the incident (weekly count) number of cases predicted by the model during the week that is N weeks after `forecast_date`.
@@ -60,7 +60,7 @@ Predictions for this target will be evaluated compared to the number of new repo
 ##### target_end_date
 Values in the `target_end_date` column must be a date in the format `YYYY-MM-DD`.
 
-This is the date for the forecast `target` and will be the Sunday at the end of the week time period. We provide a [template csv](../template/ecdc_week_to_date.csv) to convert between an ECDC week and its end date.
+This is the date for the forecast `target` and will be the Sunday at the end of the week time period. We provide a [template csv](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/template/forecast-dates.csv) to convert between an Epidemiological Week and its end date.
 
 ##### location
 Values in the `location` column must be one of the [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) (ISO-2) geocodes. We provide a [geocode file](../template/locations_eu.csv) to convert between country names and ISO-2 code (column "iso2c"), or if using R, you can use the [countrycode package](https://cran.r-project.org/web/packages/countrycode/index.html).
@@ -69,7 +69,7 @@ Values in the `location` column must be one of the [ISO 3166-1 alpha-2](https://
 Values in the `type` column are one of
 
 -  **“point”**
--   **“quantile”**
+-  **“quantile”**
 
 This value indicates whether that row corresponds to a point forecast or a quantile forecast. Point forecasts are used in visualization, while quantile forecasts are used in visualization and in ensemble construction.
 
