@@ -14,7 +14,7 @@ You can submit forecasts for only cases or deaths, or both targets.
 
 We only use **incident** forecasts: the count of new cases or deaths per week. We do not use cumulative (running total) forecasts. This varies from other forecast hubs.
 
-In future we are likely to ask for forecasts of health system burden indicators.
+In future we might add other targets such as forecasts of health system burden indicators, or estimates of infections or reproduction numbers.
 
 #### Truth data
 We evaluate forecasts against [John Hopkins University data](https://github.com/CSSEGISandData/COVID-19), and we recommend using this dataset as the basis for forecasts.
