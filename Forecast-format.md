@@ -22,7 +22,7 @@ The csv file must be contain only the following columns (in any order). No addit
 | [`forecast_date`](#forecast-date) | date | Date as **YYYY-MM-DD**, last day (Monday) of submission window |
 | Optional: [`scenario_id`](#scenario_id) | string | One of "**forecast**" or a specified "**scenario ID**". If this column is not included it will be assumed that its value is "forecast" for all rows |
 | [`target`](#target) | string | "**_#_ wk ahead inc case**" or "**_#_ wk ahead inc death**" where _#_ is between 1 and 4 |
-| [`target_end_date`](#target-end-date) | date | Date as **YYYY-MM-DD**, the last day (Sunday) of the target week |
+| [`target_end_date`](#target-end-date) | date | Date as **YYYY-MM-DD**, the last day (Saturday) of the target week |
 | [`location`](#location) | string | An **ISO-2** country code |
 | [`type`](#type) | string | One of **"point"** or **"quantile"**|
 | [`quantile`](#quantile) | numeric | For quantile forecasts, one of the 23 quantiles in `c(0.01, 0.025, seq(0.05, 0.95, by = 0.05), 0.975, 0.99` |
@@ -60,7 +60,7 @@ Predictions for this target will be evaluated compared to the number of new repo
 ##### target_end_date
 Values in the `target_end_date` column must be a date in the format `YYYY-MM-DD`.
 
-This is the date for the forecast `target` and will be the Sunday at the end of the week time period. We provide a [template csv](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/template/forecast-dates.csv) to convert between an Epidemiological Week and its end date.
+This is the date for the forecast `target` and will be the Saturday at the end of the week time period. We provide a [template csv](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/template/forecast-dates.csv) to convert between an Epidemiological Week and its end date.
 
 ##### location
 Values in the `location` column must be one of the [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) (ISO-2) geocodes. We provide a [geocode file](../template/locations_eu.csv) to convert between country names and ISO-2 code (column "iso2c"), or if using R, you can use the [countrycode package](https://cran.r-project.org/web/packages/countrycode/index.html).
