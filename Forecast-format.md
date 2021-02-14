@@ -55,7 +55,7 @@ For the week ahead horizon, we use Epidemiological Weeks (EW) defined by the [US
 ###### "inc"
 All forecasts should be for the incident (weekly count) number of cases predicted by the model during the week that is N weeks after `forecast_date`.
 
-Predictions for this target will be evaluated compared to the number of new reported cases, as recorded by [ECDC](../wiki/Targets-and-horizons#Truth-data).
+Predictions for this target will be evaluated compared to the number of new reported cases, as recorded by [JHU](../wiki/Targets-and-horizons#Truth-data).
 
 ##### target_end_date
 Values in the `target_end_date` column must be a date in the format `YYYY-MM-DD`.
