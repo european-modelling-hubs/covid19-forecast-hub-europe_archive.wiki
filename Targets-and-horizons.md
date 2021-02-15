@@ -48,7 +48,7 @@ Forecast horizons should use the Epidemiological Week (EW) format, defined by th
   - `target = "4 wk ahead inc case"`
   -  `target_end_date = "2021-01-30"`
 
-Note that weeks start on a Sunday, but we typically require submission on the Monday of that week.
+Note that weeks start on a Sunday, but we typically require submission by the Monday of that week.
 
 Date conversion helpers include:
 * Packages in R: [lubridate](https://lubridate.tidyverse.org/reference/week.html), [MMWRweek](https://cran.r-project.org/web/packages/MMWRweek/)
