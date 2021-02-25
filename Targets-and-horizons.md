@@ -23,7 +23,7 @@ We evaluate forecasts against [John Hopkins University data](https://github.com/
   - Incident cases by country and day are stored in: `time_series_covid19_confirmed_global.csv`
   - Incident deaths by country and day are stored in: `time_series_covid19_deaths_global.csv`
 * We also download the data into this repository, saved in [data-truth](https://github.com/epiforecasts/covid19-forecast-hub-europe/data-truth).
-* JHU also provide [country metadata](https://github.com/CSSEGISandData/COVID-19/blob/master/csse_covid_19_data/UID_ISO_FIPS_LookUp_Table.csv), including population counts and ISO-3 codes.
+* JHU also provide [country metadata](https://github.com/CSSEGISandData/COVID-19/blob/master/csse_covid_19_data/UID_ISO_FIPS_LookUp_Table.csv), including population counts and ISO-3 codes (but see notes).
 
 Note there are some differences between the format of the JHU data and what we require in a forecast.
 * **Spatial unit:** Subnational data are available in some countries, but we require national-level forecasts.
