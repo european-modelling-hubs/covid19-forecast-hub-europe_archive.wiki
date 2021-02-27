@@ -1,8 +1,10 @@
-Each model is required to have metadata stored in a text file. 
+Each model is required to have metadata stored in a text file. Please read the instructions here carefully before preparing the first submission, as this will fail if the Metadata is not supplied, or not supplied in the right format.
 
 The text file should be named `metadata-team-model.txt` and saved in your team sub-directory of `data-processed`.
 
-This should be written in [yaml format](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html) (i.e. `key: value`), copying the below structure. This file describes each of the variables (keys) in the yaml document. Please order the variables in this order. You can consult an [example metadata file](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/data-processed/LANL-GrowthRate/metadata-LANL-GrowthRate.txt) for further guidance.
+This should be written in [yaml format](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html) (i.e. `key: value`), copying the below structure. This file describes each of the variables (keys) in the yaml document. Please order the variables in this order. You can consult an [example metadata file](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-processed/JHU_IDD-CovidSP/metadata-JHU_IDD-CovidSP.txt) for further guidance. Each line should contain one `key: value` pair. If values span multiple lines (e.g. for the model description), lines need to be connected using the backslash (`\`) character as is done in the [example](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-processed/JHU_IDD-CovidSP/metadata-JHU_IDD-CovidSP.txt).
+
+Upon first submission, a series of checks will be run on the Metadata file, and an error thrown if any of the checks fails. If you are having trouble getting the metadata to pass the checks, please do not hesitate to get in touch with us.
 
 ## Required variables
 
@@ -50,9 +52,9 @@ Upon initial submission this field should be one of “primary”, “proposed�
   * The Hub team will determine whether the model's methodology is distinct enough that the model should be included in the ensemble, in which case the model will get the "secondary" designation.
   * If the methodology is not distinct enough, e.g. it differs from the primary model by setting certain parameters to specific values, then the model will be designated as "other".
 
-* *Secondary* means the forecasts will be visualized and eligible for inclusion in the ensemble, but will not be scored in evaluations.
+* *Secondary* means the forecasts will be visualized and eligible for inclusion in the ensemble and scoring in evaluations.
 
-* *Other* means the forecasts will not be visualized, included in the ensemble, nor scored in evaluations.
+* *Other* means the forecasts will not be visualized or included in the ensemble, but still scored in evaluations.
 
 
 ### methods
@@ -63,7 +65,7 @@ characters.
 
 ## Optional
 
-### institutional_affil
+### institution_affil
 
 University or company names, if relevant.
 
@@ -81,12 +83,11 @@ One or more twitter handles (without the @) separated by commas.
 
 ### data_inputs
 
-A description of the data sources used to inform the model and the truth data targeted by model forecasts. For example, sources might include [Google mobility](https://www.google.com/covid19/mobility/), and we usually expect target data to include [JHU data](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Targets-and-horizons#truth-data).
+A description of the data sources used to inform the model and the truth data targeted by model forecasts. For example, sources might include hospitalisation data, behavioural data such as [Google mobility](https://www.google.com/covid19/mobility/) etc., and we usually expect target data to include [JHU data](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Targets-and-horizons#truth-data).
 
 An example description could be:
 
-> cases forecasts use Google mobility data and target ECDC data
-
+> cases forecasts use hospitalisation data provided by the Ministry of Health at the national level, Google mobility data and target JHU data
 
 ### citation
 
