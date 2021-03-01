@@ -20,6 +20,7 @@
   * [Troubleshooting](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Troubleshooting-pull-requests)
 * Other
   * [Transitioning from the German/Polish COVID19 Forecast Hub](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Transitioning-from-the-German-Polish-COVID19-Forecast-Hub)
+  * [Transitioning from the US COVID19 Forecast Hub](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Transitioning-from-the-US-COVID19-Forecast-Hub)
 
 #### For developers
 * [Forecast evaluation and ensemble building](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Ensembling-and-evaluation)
