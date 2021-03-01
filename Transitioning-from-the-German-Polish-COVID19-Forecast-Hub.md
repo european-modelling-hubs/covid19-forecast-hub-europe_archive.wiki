@@ -3,18 +3,20 @@
 We here compile an overview of things to keep in mind when transitioning from the German and Polish to the European COVID-19 Forecast Hub.
 
 What stays the same:
-* The basic file format with point forecasts and 23 forecast quantiles.
-* The definition of targets one through four weeks ahead with weeks running from Sunday to Saturday.
-* The submission via GitHub pull requests, you just need to fork a new repository.
-* All evaluation criteria which will be applied to your forecasts (weighted interval score, absolute error, interval coverage rates).
+* The **basic file** format with point forecasts and 23 forecast quantiles.
+* **Case and death** forecasts will be collected.
+* The use of **epi weeks** running from Sunday to Saturday.
+* The **submission via GitHub pull requests** (you just need to fork the covid19-forecast-hub-europe repository).
+* All **evaluation criteria** which will be applied to your forecasts (weighted interval score, absolute error, interval coverage rates).
 
 What changes:
+* **No daily forecasts** will be accepted.
+* **Only incidence forecasts** will be covered (i.e. `k wk ahead inc death` and `k wk ahead inc case`). Cumulative targets will not be covered.
 * The authoritative **truth data source is JHU**.
 * Forecasts need to be submitted in a **single file per submission date** (pooling over countries and targets), the naming convention being `YYYY-mm-dd-team_name-model_name.csv`.
 * Use of rows with `type = "observed"` has been deprecated as there is only one truth data source. Including them will cause validation checks to fail.
 * An **(optional) additional column** called `scenario_id` can be included. If included, this needs to be set to `"forecast"` in all rows for short-term forecasts. Other scenarios (e.g., on vaccination strategies) may be added in the future.
-* **Only incidence targets on a weekly scale** are addressed (`"k wk ahead inc death"` and `"k wk ahead inc case"`).
-* At least in the beginning **only national level forecasts** are accepted (i.e. no Bundesländer and voivodeships).
+* At least in the beginning **only national level forecasts** will be accepted (i.e. no Bundesländer and voivodeships).
 * **Location codes** have been changed to [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2). This means you need to use `"DE"` for Germany and `"PL"` for Poland.
-* The **submission deadline** may be moved forward.
+* Starting from the fist official submission date on 8 March, the **submission deadline** will be Monday 11:59pm.
 * The **metadata format** will be updated and checked more strictly.
