@@ -2,7 +2,7 @@ We rely on Github to store and interact with forecasts. To submit a forecast, yo
 
 These steps are explained in more detail in the instructions for submitting via the [website](Submission-via-website) or [command line](Submission-via-command-line). The very first steps are to 
 
-1. fork this repository (called `epiforecasts/covid19-forecast-hub-europe`) and
+1. fork this repository (called `epiforecasts/covid19-forecast-hub-europe`) using the `Fork` button at the top right and
 2. [create a new sub-directory](Creating-a-team-directory) for your team.
 
 If you have any questions about any step in this process or would prefer to get in touch before making your first submission, just get in touch via email, the [contact form](https://covid19forecasthub.eu/contact/), or by opening a GitHub Issue on this repository.
