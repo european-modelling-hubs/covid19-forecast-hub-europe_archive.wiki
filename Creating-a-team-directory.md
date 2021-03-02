@@ -1,7 +1,7 @@
 Each team stores their forecasts in a separate folder within the `data-processed` folder of this repository.
 
 Before submitting your first forecast, please create and name your own folder in the format:
-#### `data-processed/team-model`
+#### `team-model`
 Where:
 * `team` is the team name
 * `model` is the name of your model
