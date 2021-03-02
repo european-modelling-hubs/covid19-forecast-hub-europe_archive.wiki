@@ -6,4 +6,4 @@ This is an adapted version of materials provided by the [US COVID-19 Forecast Hu
 
 In this Wiki, you will find guidance on how to [prepare for the first submission](preparing-to-submit), what [forecasts](targets-and-horizons) we are collating, how to structure your forecasts in the right [format](forecast-format), and how to submit via the github [web site](Submission-via-website) or [command line](Submission-via-command-line).
 
-For those transitioning from the German/Polish forecast hub, there is a specific set of [instructions](Transitioning-from-the-German-Polish-COVID19-Forecast-Hub).
+For those transitioning from the [US](Transitioning-from-the-US-COVID19-Forecast-Hub) or [German/Polish](Transitioning-from-the-German-Polish-COVID19-Forecast-Hub) forecast hub, there are specific sets of instructions.
