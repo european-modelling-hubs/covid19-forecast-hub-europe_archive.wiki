@@ -41,7 +41,7 @@ _This may look like the files are uploaded seperately, but it will actually crea
 
 #### Wait for validation and merge (by admins)
 That's it - now our validation scripts will check the data format, this may take a while.
-![travis](https://user-images.githubusercontent.com/25206417/82999597-897c5c80-a009-11ea-8e45-871699c7bd06.JPG)
+[[images/pull-request-demo/pr_check.png]]
 
 When it has completed successfully, your submission will be merged to the main repository by one of our admins, with the additional manual check that the `forecast_date` is either the date the pull request was submitted or the previous date. Any exceptions to this rule should be justified and documented with a comment on the pull request.
 
