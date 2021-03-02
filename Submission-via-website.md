@@ -25,8 +25,9 @@ This will create your personal copy of the repository. You can always come back 
 
 _This may look like the files are uploaded seperately, but it will actually create the folder._
 
-5. Select `commit directly to the master branch` and click on `Commit changes` (Note: this will commit to your fork).
-![commit](https://github.com/kathsherratt/covid19-forecast-hub-europe/raw/pull-request-demo/pull-request-demo/commit.png)
+5. Give the commit a meaningful name, select `commit directly to the master branch` and click on `Commit changes` (Note: this will commit to your fork).
+
+[[images/pull-request-demo/commit.png]]
 
 #### Create pull request
 6. Now that your submission is uploaded to your fork, the next step is to open a pull request to _pull_ your submission to the main repository. In your fork click on `New pull request`:
