@@ -17,7 +17,7 @@ We only use **incident** forecasts: the count of new cases or deaths per week. W
 In future we might add other targets such as forecasts of health system burden indicators, or estimates of infections or reproduction numbers.
 
 #### Truth data
-We evaluate forecasts against [John Hopkins University data](https://github.com/CSSEGISandData/COVID-19), and we recommend using this dataset as the basis for forecasts.
+We evaluate forecasts against [Johns Hopkins University data](https://github.com/CSSEGISandData/COVID-19), and we recommend using this dataset as the basis for forecasts.
 
 * Data are available to [download here](https://github.com/CSSEGISandData/COVID-19/tree/master/csse_covid_19_data/csse_covid_19_time_series).
   - Incident cases by country and day are stored in: `time_series_covid19_confirmed_global.csv`
