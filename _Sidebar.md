@@ -14,6 +14,7 @@
     * [Scenarios](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Scenarios)
   * [Forecast format](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Forecast-format)
   * [Checking your submission](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Check-submission)
+  * [Visualising your forecasts](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Visualising-your-forecasts)
 * Submitting
   * [Submitting using GitHub website](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Submission-via-website)
   * [Submitting using Github command line](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Submission-via-command-line)
