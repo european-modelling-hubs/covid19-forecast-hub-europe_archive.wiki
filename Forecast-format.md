@@ -63,7 +63,7 @@ Values in the `target_end_date` column must be a date in the format `YYYY-MM-DD`
 This is the date for the forecast `target` and will be the Saturday at the end of the week time period. We provide a [template csv](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/template/forecast-dates.csv) to convert between an Epidemiological Week and its end date.
 
 ##### location
-Values in the `location` column must be one of the [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) (ISO-2) geocodes. We provide a [geocode file](../template/locations_eu.csv) to convert between country names and ISO-2 code (column "iso2c"), or if using R, you can use the [countrycode package](https://cran.r-project.org/web/packages/countrycode/index.html).
+Values in the `location` column must be one of the [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) (ISO-2) geocodes. We provide a [geocode file](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/data-locations/locations_eu.csv) to convert between country names and ISO-2 code (column "iso2c"), or if using R, you can use the [countrycode package](https://cran.r-project.org/web/packages/countrycode/index.html).
 
 ##### type
 Values in the `type` column are one of
