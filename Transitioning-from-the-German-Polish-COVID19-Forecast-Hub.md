@@ -21,4 +21,4 @@ What changes:
 * At least in the beginning **only national level forecasts** will be accepted (i.e. no Bundesländer and voivodeships).
 * **Location codes** have been changed to [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2). This means you need to use `"DE"` for Germany and `"PL"` for Poland.
 * Starting from the fist official submission date on 8 March, the **submission deadline** will be Monday 11:59pm.
-* The **metadata format** [has been updated](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Metadata) and will be checked more strictly.
+* The **metadata format** [has been updated](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Metadata) and will be checked more strictly. Metadata files are compulsory in the European COVID-19 Forecast Hub.
