@@ -12,4 +12,4 @@ Broadly, the steps to submit are:
 
 These steps are explained in more detail in the instructions for submitting via the [website](Submission-via-website) or [command line](Submission-via-command-line). If you are working on your first Github pull request, there are also some helpful beginner [guides to Github](https://makeapullrequest.com/).
 
-If you have any questions about any step in this process or would like to get in touch before making your first submission, please [contact us](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki).
+If you have any questions about any step in this process or would like to get in touch before making your first submission, please [contact us](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki#contact-us).
