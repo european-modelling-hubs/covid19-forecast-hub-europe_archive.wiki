@@ -26,7 +26,7 @@ The csv file must be contain only the following columns (in any order). No addit
 | [`location`](#location) | string | An **ISO-2** country code |
 | [`type`](#type) | string | One of **"point"** or **"quantile"**|
 | [`quantile`](#quantile) | numeric | For quantile forecasts, one of the 23 quantiles in `c(0.01, 0.025, seq(0.05, 0.95, by = 0.05), 0.975, 0.99` |
-| [`value`](#value) | numeric | The **predicted count**, a non-negative number of new cases or deaths in the forecast week |
+| [`value`](#value) | numeric | The **predicted count**, a non-negative integer number of new cases or deaths in the forecast week |
 
 ### Notes on each variable
 ##### forecast_date
@@ -90,5 +90,8 @@ Together with the single point forecast, this means that there should be 24 rows
 If `type` is “point”, the `quantile` column value should be set to “NA”.
 
 ##### value
+
+Values should be non-negative, integer counts.
+
 - For a “point” prediction, `value` is simply the value of that point prediction for the `target` and `location` associated with that row.
 - For a “quantile” prediction, `value` is the inverse of the cumulative distribution function (CDF) for the `target`, `location`, and `quantile` associated with that row.
