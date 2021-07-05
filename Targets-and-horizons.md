@@ -32,6 +32,14 @@ Note there are some differences between the format of the JHU data and what we r
 * **Values:** JHU data may in some cases differ slightly from individual national datasets, and JHU data can be revised retrospectively. We still recommend using JHU data in forecasting so that we share a common dataset with which to compare across models.
 * **Location codes:** JHU uses ISO-3 codes whereas we use ISO-2 codes. For conversion between the two, you can consult our [template](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/data-locations/locations_eu.csv) or, if using R, the [countrycode package](https://cran.r-project.org/web/packages/countrycode/index.html).
 
+#### Additional data sources
+We do not use or evaluate against these data, but the following might be useful for modelling targets:
+
+Data | Description | Source | Link
+--- | --- | --- | ---
+Vaccination | Number of vaccine doses distributed by manufacturers, number of first, second and unspecified doses administered | ECDC | [Data on COVID-19 vaccination in the EU/EEA](https://www.ecdc.europa.eu/en/publications-data/data-covid-19-vaccination-eu-eea)
+Variants of concern | Volume of COVID-19 sequencing, the number and percentage distribution of VOC for each country, week and variant submitted since 2020-W40  | ECDC | [Data on SARS-CoV-2 variants in the EU/EEA](https://www.ecdc.europa.eu/en/publications-data/data-virus-variants-covid-19-eueea)
+Testing |  Weekly testing rate and weekly test positivity | ECDC | [Data on testing for COVID-19 by week and country](https://www.ecdc.europa.eu/en/publications-data/covid-19-testing)
 
 ## Horizon and frequency
 #### Horizon
