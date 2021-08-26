@@ -18,7 +18,7 @@ We only use **incident** forecasts: the count of new cases or deaths per week. W
 In future we might add other targets such as estimates of infections or reproduction numbers.
 
 #### Truth data
-We evaluate forecasts against [Johns Hopkins University data](https://github.com/CSSEGISandData/COVID-19) (for cases and deaths) and data collated by ECDC from national health authorities, and we recommend using these datasets as the basis for forecasts.
+We evaluate forecasts against [Johns Hopkins University data](https://github.com/CSSEGISandData/COVID-19) (for cases and deaths) and data collated by ECDC from national health authorities (for hospitalisations), and we recommend using these datasets as the basis for forecasts.
 
 Data are available in the [data-truth](https://github.com/epiforecasts/covid19-forecast-hub-europe/tree/main/data-truth) directory.
 
