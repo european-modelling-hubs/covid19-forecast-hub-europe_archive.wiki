@@ -21,7 +21,7 @@ The csv file must be contain only the following columns (in any order). No addit
 | -------- | -------- | ------- |
 | [`forecast_date`](#forecast-date) | date | Date as **YYYY-MM-DD**, last day (Monday) of submission window |
 | Optional: [`scenario_id`](#scenario_id) | string | One of "**forecast**" or a specified "**scenario ID**". If this column is not included it will be assumed that its value is "forecast" for all rows |
-| [`target`](#target) | string | "**_#_ wk ahead inc case**" or "**_#_ wk ahead inc death**" where _#_ is usually between 1 and 4 |
+| [`target`](#target) | string | "**_#_ wk ahead inc case**", "**_#_ wk ahead inc death**" or "**_#_ wk ahead inc hosp**" where _#_ is usually between 1 and 4 |
 | [`target_end_date`](#target-end-date) | date | Date as **YYYY-MM-DD**, the last day (Saturday) of the target week |
 | [`location`](#location) | string | An **ISO-2** country code |
 | [`type`](#type) | string | One of **"point"** or **"quantile"**|
@@ -45,6 +45,7 @@ If this column is not included it will be assumed that its value is "forecast" f
 Values in the `target` column must be a character (string) and be one of the following specific targets:
 
 - **"_#_ wk ahead inc case"**
+- **"_#_ wk ahead inc hosp"**
 - **"_#_ wk ahead inc death"**
 
 ###### "_#_ wk ahead"
