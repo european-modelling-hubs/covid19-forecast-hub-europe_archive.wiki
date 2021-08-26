@@ -6,31 +6,27 @@ Please take care when submitting the forecasts to be clear which target and hori
 
 ## Targets
 #### Targets
-We are currently focused on two forecast targets:
+We are currently focused on three forecast targets:
 * **Weekly new COVID-19 cases**
+* **Weekly new COVID-19 hospitalisations**
 * **Weekly new COVID-19 deaths**
 
-You can submit forecasts for only cases or deaths, or both targets.
+You can submit forecasts for only cases or hospitalisations or deaths, or multiple targets.
 
 We only use **incident** forecasts: the count of new cases or deaths per week. We do not use cumulative (running total) forecasts. This varies from other forecast hubs.
 
-In future we might add other targets such as forecasts of health system burden indicators, or estimates of infections or reproduction numbers.
+In future we might add other targets such as estimates of infections or reproduction numbers.
 
 #### Truth data
-We evaluate forecasts against [Johns Hopkins University data](https://github.com/CSSEGISandData/COVID-19), and we recommend using this dataset as the basis for forecasts.
+We evaluate forecasts against [Johns Hopkins University data](https://github.com/CSSEGISandData/COVID-19) (for cases and deaths) and data collated by ECDC from national health authorities, and we recommend using these datasets as the basis for forecasts.
 
-* Data are available to [download here](https://github.com/CSSEGISandData/COVID-19/tree/master/csse_covid_19_data/csse_covid_19_time_series).
-  - Incident cases by country and day are stored in: `time_series_covid19_confirmed_global.csv`
-  - Incident deaths by country and day are stored in: `time_series_covid19_deaths_global.csv`
-* We also download the data into this repository, saved in [data-truth](https://github.com/epiforecasts/covid19-forecast-hub-europe/data-truth).
-* JHU also provide [country metadata](https://github.com/CSSEGISandData/COVID-19/blob/master/csse_covid_19_data/UID_ISO_FIPS_LookUp_Table.csv), including population counts and ISO-3 codes (but see notes).
+Data are available in the [data-truth](https://github.com/epiforecasts/covid19-forecast-hub-europe/tree/main/data-truth) directory.
 
-Note there are some differences between the format of the JHU data and what we require in a forecast.
+Note there are some differences between the format of the source data sets and what we require in a forecast.
 * **Spatial unit:** Subnational data are available in some countries, but we require national-level forecasts.
-* **Time unit:** Data are reported daily, but we require [weekly](#Date-format) forecasts.
-* **Counts:** JHU data are cumulative, but we require a forecast of the new (incident) count over the time horizon of each target.
-* **Values:** JHU data may in some cases differ slightly from individual national datasets, and JHU data can be revised retrospectively. We still recommend using JHU data in forecasting so that we share a common dataset with which to compare across models.
-* **Location codes:** JHU uses ISO-3 codes whereas we use ISO-2 codes. For conversion between the two, you can consult our [template](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/data-locations/locations_eu.csv) or, if using R, the [countrycode package](https://cran.r-project.org/web/packages/countrycode/index.html).
+* **Time unit:** Source data are reported daily, but we require [weekly](#Date-format) forecasts.
+* **Counts:** JHU data are cumulative, but we require a forecast of the new (incident) count over the time horizon of each target. We derive incident data by taking weekly differences of the cumulative data.
+* **Values:** JHU data may in some cases differ slightly from individual national datasets, and JHU data can be revised retrospectively. We still recommend using the data provided for forecasting so that we share a common dataset with which to compare across models.
 
 #### Additional data sources
 We do not use or evaluate against these data, but the following might be useful for modelling targets:
@@ -64,9 +60,9 @@ Date conversion helpers include:
 * We provide a [csv template](https://github.com/epiforecasts/covid19-forecast-hub-europe/tree/main/template/forecast-dates.csv) with the start and end dates for one-week-ahead forecasts at the respective forecast dates (which we assume to be Mondays, in line with the weekly submission deadlines)
 
 #### Frequency
-Forecasts can be submitted once per week only.
-* Submission can be at any time between Thursday and Monday (23:59 GMT).
-* We recommend submitting on a Monday: this is also the `forecast_date`.
+Forecasts should be submitted once per week only.
+* Submission can be at any time/day of the week.
+* We recommend submitting on Monday: if the forecast date is on a Saturday, Sunday or Monday then the “1 week ahead forecast” is for the week ending the Saturday following. If the forecast date is any other day of the week, then the “1 week ahead forecast” is for the week ending the second Saturday following. For example, for a forecast made on 30 July, 31 July, 1 August or 2 August, the “1 week ahead forecast” is for the week ending 7 August, and for a forecast date of 3-9 August the “1 week ahead forecast” is for the week ending 14 August. Whilst submitting on a weekday other than Monday therefore puts teams at a disadvantage in terms of the information available, we do accept forecasts on any other dates, and we will monitor whether the submission date makes any difference in the quality of forecasts.
 
 ## Location
 You can submit a forecast for a single country, or any combination of the target countries ([EU](https://en.wikipedia.org/wiki/Member_state_of_the_European_Union), [EFTA](https://en.wikipedia.org/wiki/European_Free_Trade_Association) and the UK). We use [ISO-2](../wiki/Forecast-format#location) codes to identify countries.
