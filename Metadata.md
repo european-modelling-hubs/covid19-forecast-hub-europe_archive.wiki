@@ -38,7 +38,7 @@ If you only have a more technical site, e.g. github repo, please include that li
 
 ### license
 
-One of [licenses]([https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Licensing). If the value is "LICENSE.txt", then a LICENSE.txt file must exist within the `data-processed/team-model` folder and provide a license.
+One of [licenses]([https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Licensing). If the value is "other", then a LICENSE.txt file must exist within the `data-processed/team-model` folder and provide a license.
 
 We encourage teams to submit as a "cc-by-4.0" to allow the broadest possible uses including private vaccine production (which would be excluded by the "cc-by-nc-4.0" license).
 
