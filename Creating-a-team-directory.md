@@ -14,7 +14,6 @@ Both `team` and `model` should be less than 15 characters and not include hyphen
 Each sub-directory should contain:
 
 * Metadata file
-* License file (optional)
 * Forecasts
 
 ### Metadata
