@@ -1,6 +1,6 @@
 Welcome to the European Covid-19 Forecast Hub!
 
-For forecast visualisations and reports, go to [covid19forecasthub.eu](https://covid19forecasthub.eu/index.html).
+For forecast visualisations and reports, go to <https://covid19forecasthub.eu/>.
 
 This Wiki contains technical details required for submitting forecasts to the European forecast hub.
 
