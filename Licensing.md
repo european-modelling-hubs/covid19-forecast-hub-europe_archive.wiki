@@ -16,6 +16,6 @@ These are some standard licenses that are being used, with their metadata refere
 We encourage teams to submit as a "cc-by-4.0" to allow the broadest possible uses including private vaccine production (which would be excluded by the "cc-by-nc-4.0" license).
 
 If you use a separate license:
-* Specify "other" in the `license` field of the [metadata](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Meta-data) file.
+* Specify "other" in the `license` field of the [metadata](Metadata) file.
 * Include a `LICENSE.txt` file in your `data-processed/team-model` folder
 

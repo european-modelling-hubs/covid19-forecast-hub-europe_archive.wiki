@@ -1,6 +1,6 @@
 There is no obligation to submit forecasts for all suggested targets or horizons, and it is up to you to decide which you are comfortable forecasting with your model.
 
-Please take care when submitting the forecasts to be clear which target and horizon you are using: use this page and the [formatting guide](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki/Forecast-format).
+Please take care when submitting the forecasts to be clear which target and horizon you are using: use this page and the [formatting guide](Forecast-format).
 
 ## Targets
 #### Targets

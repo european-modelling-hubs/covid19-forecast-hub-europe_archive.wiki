@@ -1,4 +1,4 @@
-Each pull request to our repository triggers an automated validation of the formatting requirements for forecast files in the `data-processed` file. We check each element listed in the [forecast format](./Forecast-format) guide. 
+Each pull request to our repository triggers an automated validation of the formatting requirements for forecast files in the `data-processed` file. We check each element listed in the [forecast format](Forecast-format) guide. 
 
 These are implemented in the `validation` submodule, which is referenced to a separate [repository](https://github.com/epiforecasts/covid19-forecast-hub-europe-validations). 
 

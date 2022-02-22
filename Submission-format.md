@@ -34,10 +34,10 @@ This should correspond with the date in the filename: see [above](#Forecast-date
 
 ##### scenario_id
 This optional column identifies whether a model is predicting a forecast, or using a scenario. The value of `scenario_id` should be a character (string) and one of:
-- **"forecast"**, indicating that the values are true forecasts, i.e. reflect probabilities of observing future values in the [truth data](../wiki/Targets-and-horizons#truth-data)
-- a valid [**scenario ID**](../wiki/Scenarios)
+- **"forecast"**, indicating that the values are true forecasts, i.e. reflect probabilities of observing future values in the [truth data](Targets-and-horizons#truth-data)
+- a valid [**scenario ID**](Scenarios)
 
-Initially, only forecasts will be accepted, but with the ECDC, we are developing scenarios, e.g. around vaccination and policies. See [scenarios](../wiki/Scenarios) for details.
+Initially, only forecasts will be accepted, but with the ECDC, we are developing scenarios, e.g. around vaccination and policies. See [scenarios](Scenarios) for details.
 
 If this column is not included it will be assumed that its value is "forecast" for all rows in the file.
 
@@ -51,12 +51,12 @@ Values in the `target` column must be a character (string) and be one of the fol
 ###### "_#_ wk ahead"
 "_#_" will usually be a number between 1 and 4.
 
-For the week ahead horizon, we use Epidemiological Weeks (EW) defined by the [US CDC](https://wwwn.cdc.gov/nndss/document/MMWR_Week_overview.pdf). Each week starts on Sunday and ends on Saturday. See [here](../wiki/Targets-and-horizons#date-format) for more detail on EW weeks, and the [template file](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/template/date-to-epiweek.csv) for csv files converting between dates and EW weeks.
+For the week ahead horizon, we use Epidemiological Weeks (EW) defined by the [US CDC](https://wwwn.cdc.gov/nndss/document/MMWR_Week_overview.pdf). Each week starts on Sunday and ends on Saturday. See [here](Targets-and-horizons#date-format) for more detail on EW weeks, and the [template file](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/template/date-to-epiweek.csv) for csv files converting between dates and EW weeks.
 
 ###### "inc"
 All forecasts should be for the incident (weekly count) number of cases predicted by the model during the week that is N weeks after `forecast_date`.
 
-Predictions for this target will be evaluated compared to the number of new reported cases, as recorded by [JHU](../wiki/Targets-and-horizons#Truth-data).
+Predictions for this target will be evaluated compared to the number of new reported cases, as recorded by [JHU](Targets-and-horizons#Truth-data).
 
 ##### target_end_date
 Values in the `target_end_date` column must be a date in the format `YYYY-MM-DD`.
