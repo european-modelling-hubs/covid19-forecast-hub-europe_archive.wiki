@@ -13,7 +13,7 @@
 * Forecasting
   * [Targets and horizons](Targets-and-horizons)
   * [Submission format](Submission-format)
-  * [Checking your submission](Check-submission)
+  * [Checking your submission](https://covid19-forecast-hub-europe.github.io/ForecastHubValidations/articles/ForecastHubValidations.html)
   * [Visualising your forecasts](Visualising-your-forecasts)
 * Submitting
   * [Submitting using GitHub website](Submission-via-website)
