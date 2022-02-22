@@ -10,8 +10,3 @@ For those transitioning from the [US](Transitioning-from-the-US-COVID19-Forecast
 
 This is an adapted version of materials provided by the [US COVID-19 Forecast Hub](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-processed/README.md) and [Germany and Poland COVID-19 Forecast Hub](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki), both under the MIT license.
 
-### Contact us
-
-If you notice anything wrong or missing, or have any questions about your submission, please get in touch:
-- Send us an [email](mailto:mail@covid19forecasthub.eu)
-- Open a new [Issue](https://github.com/epiforecasts/covid19-forecast-hub-europe/issues/new)
