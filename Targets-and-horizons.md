@@ -40,7 +40,7 @@ Testing |  Weekly testing rate and weekly test positivity | ECDC | [Data on test
 For forecasts, we focus horizons of between 1 and 4 weeks ahead. Teams can submit forecasts for any combination of horizons up to 20 weeks ahead but caution that teams should only submit forecasts for horizons that they are happy to be compared to truth data, i.e taken as true predictions. We suggest that teams focus on the period up to 4 weeks ahead.
 
 ##### Date format
-Forecast horizons should use the Epidemiological Week (EW) format, defined by the [US CDC](https://wwwn.cdc.gov/nndss/document/MMWR_Week_overview.pdf). Each week starts on Sunday and ends on Saturday.  For example:
+Forecast horizons should use the Epidemiological Week (EW) format, defined by the [US CDC](https://ndc.services.cdc.gov/wp-content/uploads/MMWR_Week_overview.pdf). Each week starts on Sunday and ends on Saturday.  For example:
 * A **1 week ahead** case forecast submitted on Monday 4th January 2021 should cover the seven days including Sunday 3rd January to Saturday 9th January. In this example, the forecast file would include:
   - `forecast_date = "2021-01-04"`
   - `target = "1 wk ahead inc case"`
