@@ -20,7 +20,7 @@ The csv file must be contain only the following columns (in any order). No addit
 | column | column type | description |
 | -------- | -------- | ------- |
 | [`forecast_date`](#forecast-date) | date | Date as **YYYY-MM-DD**, last day (Monday) of submission window |
-| Optional: [`scenario_id`](#scenario_id) | string | One of "**forecast**" or a specified "**scenario ID**". If this column is not included it will be assumed that its value is "forecast" for all rows |
+| Optional: [`scenario_id`](#scenario_id) | string | If included, must be "**forecast**" |
 | [`target`](#target) | string | "**_#_ wk ahead inc case**", "**_#_ wk ahead inc death**" or "**_#_ wk ahead inc hosp**" where _#_ is usually between 1 and 4 |
 | [`target_end_date`](#target-end-date) | date | Date as **YYYY-MM-DD**, the last day (Saturday) of the target week |
 | [`location`](#location) | string | An **ISO-2** country code |
@@ -33,13 +33,10 @@ The csv file must be contain only the following columns (in any order). No addit
 This should correspond with the date in the filename: see [above](#Forecast-date).
 
 ##### scenario_id
-This optional column identifies whether a model is predicting a forecast, or using a scenario. The value of `scenario_id` should be a character (string) and one of:
-- **"forecast"**, indicating that the values are true forecasts, i.e. reflect probabilities of observing future values in the [truth data](Targets-and-horizons#truth-data)
-- a valid [**scenario ID**](Scenarios)
 
-Initially, only forecasts will be accepted, but with the ECDC, we are developing scenarios, e.g. around vaccination and policies. See [scenarios](Scenarios) for details.
+This optional column identifies whether a model is predicting a forecast, or using a scenario. In the case of the Forecast Hub, the value of `scenario_id` should be **"forecast"**, indicating that the values are true forecasts, i.e. reflect probabilities of observing future values in the [truth data](Targets-and-horizons#truth-data)
 
-If this column is not included it will be assumed that its value is "forecast" for all rows in the file.
+For actual scenario modelling, please refer to the [European Covid-19 Scenario Hub page](https://covid19scenariohub.eu/).
 
 ##### target
 Values in the `target` column must be a character (string) and be one of the following specific targets:
