@@ -1,6 +1,6 @@
 <div align="center">
 
-#### [Home](https://github.com/epiforecasts/covid19-forecast-hub-europe/wiki)
+#### [[Home]]
 
 </div>
 
