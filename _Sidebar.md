@@ -28,3 +28,4 @@
 
 * [Forecast evaluation and ensemble building](Ensembling-and-evaluation)
 * Creation of an equally weighted ensemble forecast
+* [Merging weekly submissions](weekly-merges)
