@@ -1,6 +1,6 @@
 Each model is required to have metadata stored in a text file. Please read the instructions here carefully before preparing the first submission, as this will fail if the Metadata is not supplied, or not supplied in the right format.
 
-The text file should be named `metadata-team-model.txt` and saved in your team sub-directory of `data-processed`.
+The text file should be named `team-model.yml` and saved in your [`model-metadata/` directory](https://github.com/covid19-forecast-hub-europe/covid19-forecast-hub-europe/tree/main/model-metadata).
 
 This should be written in [yaml format](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html) (i.e. `key: value`), copying the below structure. This file describes each of the variables (keys) in the yaml document. Please order the variables in this order. You can consult an [example metadata file](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/data-processed/EuroCOVIDhub-ensemble/metadata-EuroCOVIDhub-ensemble.txt) for further guidance. Each line should contain one `key: value` pair.
 
@@ -25,7 +25,17 @@ A list of all individuals involved in the forecasting effort and their affiliati
 
 The syntax of this field should be
 
-`name1 (affiliation1) <user@address>, name2 (affiliation2) <user2@address2>`
+```
+model_contributors:
+  - name: Contributor 1
+    affiliation: Affiliation 1
+    email: user1@example.com
+  - name: Contributor 2
+    affiliation: Affiliation 2
+    email: user2@example.com
+```
+
+For each contributor, you can also add the optional `twitter` and `orcid` fields.
 
 ### website_url
 
@@ -65,10 +75,6 @@ characters.
 
 ## Optional
 
-### institution_affil
-
-University or company names, if relevant.
-
 ### team_funding
 
 Like an acknowledgement in a manuscript, you can acknowledge funding here.
@@ -76,10 +82,6 @@ Like an acknowledgement in a manuscript, you can acknowledge funding here.
 ### repo_url
 
 A github (or similar) repository url.
-
-### twitter_handles
-
-One or more twitter handles (without the @) separated by commas.
 
 ### data_inputs
 
