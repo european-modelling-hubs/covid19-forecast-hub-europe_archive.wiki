@@ -1,6 +1,6 @@
 Each model is required to have metadata stored in a text file. Please read the instructions here carefully before preparing the first submission, as this will fail if the Metadata is not supplied, or not supplied in the right format.
 
-The text file should be named `team-model.yml` and saved in your [`model-metadata/` directory](https://github.com/covid19-forecast-hub-europe/covid19-forecast-hub-europe/tree/main/model-metadata).
+The text file should be named `team-model.yml` and saved in the [`model-metadata/` directory](https://github.com/covid19-forecast-hub-europe/covid19-forecast-hub-europe/tree/main/model-metadata).
 
 This should be written in [yaml format](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html) (i.e. `key: value`), copying the below structure. This file describes each of the variables (keys) in the yaml document. Please order the variables in this order. You can consult an [example metadata file](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/data-processed/EuroCOVIDhub-ensemble/metadata-EuroCOVIDhub-ensemble.txt) for further guidance. Each line should contain one `key: value` pair.
 
