@@ -11,16 +11,11 @@ Where:
 
 Both `team` and `model` should be less than 15 characters and not include hyphens. If submitting multiple models, please create a `team-model` folder for each.
 
-Each sub-directory should contain:
-
-* Metadata file
-* Forecasts
-
 ### Metadata
 
-Participating teams must provide a [metadata file](Metadata), including some information about the team and methods. The metadata file should be named similarly to your sub-directory:
+Participating teams must provide a [metadata file](Metadata), including some information about the team and methods. The metadata file should be placed in the [`model-metadata/` folder](https://github.com/covid19-forecast-hub-europe/covid19-forecast-hub-europe/tree/main/model-metadata) and named similarly to your sub-directory:
 
-`metadata-team-model.txt`
+`team-model.yml`
 
 ### Forecasts
 
