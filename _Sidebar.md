@@ -27,5 +27,6 @@
 #### For developers
 
 * [Forecast evaluation and ensemble building](Ensembling-and-evaluation)
+* [Editing the website](Editing-website)
 * Creation of an equally weighted ensemble forecast
 * [Merging weekly submissions](weekly-merges)
