@@ -25,3 +25,9 @@ The forecast hub framework has an additional unusual complication: reports are g
 Reports are automatically rendered:
 - [At 16:00 UTC on Sunday for country reports](https://github.com/covid19-forecast-hub-europe/covid19-forecast-hub-europe/blob/main/.github/workflows/reports-country.yml#L4-L5)
 - [At 11:45 on Tuesday and Wednesday for model reports](https://github.com/covid19-forecast-hub-europe/covid19-forecast-hub-europe/blob/main/.github/workflows/reports-country.yml#L4-L5)
+
+# Git flow
+
+Whenever you try to edit the website, whether to modify or remove a page, or modify the reports, please do so by submitting a Pull Request and wait until all checks have passed (green check mark) to merge it. We have built in safeguards to ensure that you don't push changes in one place which break things in another place. 
+
+![](https://user-images.githubusercontent.com/10783929/179529195-da881937-ba6c-422c-96a9-85b7d2366e10.png)
