@@ -4,21 +4,23 @@ Please take care when submitting the forecasts to be clear which target and hori
 
 ## Targets
 #### Targets
-We are currently focused on three forecast targets:
-* **Weekly new COVID-19 cases**
+We are currently focused on the forecast target of:
 * **Weekly new COVID-19 hospitalisations**
+In addition we are continuing to solicit forecasts of:
+* **Weekly new COVID-19 cases**
 * **Weekly new COVID-19 deaths**
 
 You can submit forecasts for only cases or hospitalisations or deaths, or multiple targets.
+The current priority for the Hub is on hospitalisations.
 
-We only use **incident** forecasts: the count of new cases or deaths per week. We do not use cumulative (running total) forecasts. This varies from other forecast hubs.
-
-In future we might add other targets such as estimates of infections or reproduction numbers.
+We only use **incident** forecasts: the count of new hospitalisations (or cases/deaths) per week. We do not use cumulative (running total) forecasts. This varies from other forecast hubs.
 
 #### Truth data
-We evaluate forecasts against [Johns Hopkins University data](https://github.com/CSSEGISandData/COVID-19) (for cases and deaths) and data collated by ECDC from national health authorities (for hospitalisations), and we recommend using these datasets as the basis for forecasts.
+We evaluate forecasts against hospitalisation data synthesised by [Our World in Data](https://ourworldindata.org/covid-hospitalizations).
+Because data can be subject to ongoing revisions we assume that data for any given week is stable when downloaded 4 weeks later and ignore any further revisions from that moment.
+In addition we are evaluation case and death forecasts against data ocllated by [Johns Hopkins University data](https://github.com/CSSEGISandData/COVID-19). We recommend using these datasets as the basis for forecasts.
 
-Data are available in the [data-truth](https://github.com/epiforecasts/covid19-forecast-hub-europe/tree/main/data-truth) directory.
+More information on the data sources, and on the truth files we make available to forecasters, is available in the [data-truth](https://github.com/epiforecasts/covid19-forecast-hub-europe/tree/main/data-truth) directory.
 
 Note there are some differences between the format of the source data sets and what we require in a forecast.
 * **Spatial unit:** Subnational data are available in some countries, but we require national-level forecasts.
@@ -37,18 +39,32 @@ Testing |  Weekly testing rate and weekly test positivity | ECDC | [Data on test
 
 ## Horizon and frequency
 #### Horizon
-For forecasts, we focus horizons of between 1 and 4 weeks ahead. Teams can submit forecasts for any combination of horizons up to 20 weeks ahead but caution that teams should only submit forecasts for horizons that they are happy to be compared to truth data, i.e taken as true predictions. We suggest that teams focus on the period up to 4 weeks ahead.
+For forecasts, we focus on horizons of between 1 and 4 weeks ahead. 
+Teams can submit forecasts for any combination of horizons up to 20 weeks ahead but caution that teams should only submit forecasts for horizons that they are happy to be compared to truth data, i.e taken as true predictions. 
+In addition to future data, teams can submit their estimates of the final (4 weeks after the date) value of past truth data.
+This reflects the fact that data may be revised in the future.
+Corresponding horizons are indicated by a zero or negative values (e.g. "-1 wk ahead" for the data one week before the forecast date).
+
+Ideally we would like teams to provide values both for past weeks (where revisions are to be expected) and future weeks up to 4 weeks ahead.
 
 ##### Date format
 Forecast horizons should use the Epidemiological Week (EW) format, defined by the [US CDC](https://ndc.services.cdc.gov/wp-content/uploads/MMWR_Week_overview.pdf). Each week starts on Sunday and ends on Saturday.  For example:
-* A **1 week ahead** case forecast submitted on Monday 4th January 2021 should cover the seven days including Sunday 3rd January to Saturday 9th January. In this example, the forecast file would include:
-  - `forecast_date = "2021-01-04"`
-  - `target = "1 wk ahead inc case"`
-  -  `target_end_date = "2021-01-09"`
-* A **4 week ahead** case forecast submitted on Monday 4th January would include the period Sunday 24th January to Saturday 30th January 2021. In this example:
-  - `forecast_date = "2021-01-04"`
-  - `target = "4 wk ahead inc case"`
-  -  `target_end_date = "2021-01-30"`
+* A **1 week ahead** hospitalisation forecast submitted on Monday 6th March 2023 should cover the seven days including Sunday 5th March to Saturday 11th March. In this example, the forecast file would include:
+  - `forecast_date = "2023-03-06"`
+  - `target = "1 wk ahead inc hosp"`
+  - `target_end_date = "2023-03-11"`
+* A **4 week ahead** hospitalisation forecast submitted on Monday 6th March 2023 would include the period Sunday 26th March to Saturday 1st April 2023. In this example:
+  - `forecast_date = "2023-03-06"`
+  - `target = "4 wk ahead inc hosp"`
+  - `target_end_date = "2023-04-01"`
+* A **0 week past** hospitalisation nowcast submitted on Monday 6th March 2023 would include the period Sunday 26th February to Saturday 5th March 2023. In this example:
+  - `forecast_date = "2023-03-06"`
+  - `target = "0 wk ahead inc hosp"`
+  - `target_end_date = "2023-03-05"`
+* A **2 week past** hospitalisation nowcast submitted on Monday 6th March 2023 would include the period Sunday 12th February to Saturday 18th February 2023. In this example:
+  - `forecast_date = "2023-03-06"`
+  - `target = "-2 wk ahead inc hosp"`
+  - `target_end_date = "2023-02-18"`
 
 Note that weeks start on a Sunday, but we require submission by the Monday evening of that week.
 
