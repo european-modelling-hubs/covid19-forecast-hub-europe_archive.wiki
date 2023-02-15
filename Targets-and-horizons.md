@@ -6,6 +6,7 @@ Please take care when submitting the forecasts to be clear which target and hori
 #### Targets
 We are currently focused on the forecast target of:
 * **Weekly new COVID-19 hospitalisations**
+
 In addition we are continuing to solicit forecasts of:
 * **Weekly new COVID-19 cases**
 * **Weekly new COVID-19 deaths**
@@ -16,9 +17,15 @@ The current priority for the Hub is on hospitalisations.
 We only use **incident** forecasts: the count of new hospitalisations (or cases/deaths) per week. We do not use cumulative (running total) forecasts. This varies from other forecast hubs.
 
 #### Truth data
-We evaluate forecasts against hospitalisation data synthesised by [Our World in Data](https://ourworldindata.org/covid-hospitalizations).
-Because data can be subject to ongoing revisions we assume that data for any given week is stable when downloaded 4 weeks later and ignore any further revisions from that moment.
-In addition we are evaluation case and death forecasts against data ocllated by [Johns Hopkins University data](https://github.com/CSSEGISandData/COVID-19). We recommend using these datasets as the basis for forecasts.
+
+We evaluate forecasts against:
+
+- Hospitalisation data synthesised by [Our World in Data](https://ourworldindata.org/covid-hospitalizations)
+- Case and death data collated by [Johns Hopkins University](https://github.com/CSSEGISandData/COVID-19)
+
+We recommend using these datasets as the basis for forecasts. 
+
+Because data can be subject to ongoing revisions, we assume that data for any given week is stable when downloaded 4 weeks later and ignore any further revisions from that moment. This means that all forecasts are only evaluated against data produced 4 weeks after the forecast target date (even if that data point is later revised).
 
 More information on the data sources, and on the truth files we make available to forecasters, is available in the [data-truth](https://github.com/epiforecasts/covid19-forecast-hub-europe/tree/main/data-truth) directory.
 
