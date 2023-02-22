@@ -21,7 +21,7 @@ The csv file must be contain only the following columns (in any order). No addit
 | -------- | -------- | ------- |
 | [`forecast_date`](#forecast-date) | date | Date as **YYYY-MM-DD**, last day (Monday) of submission window |
 | Optional: [`scenario_id`](#scenario_id) | string | If included, must be "**forecast**" |
-| [`target`](#target) | string | "**_#_ wk ahead inc case**", "**_#_ wk ahead inc death**" or "**_#_ wk ahead inc hosp**" where _#_ is usually between -3 and 4 (see [Targets and Horizons](targets-and-horizons)) |
+| [`target`](#target) | string | "**_#_ wk ahead inc case**", "**_#_ wk ahead inc death**" or "**_#_ wk ahead inc hosp**" where _#_ is usually between -2 and 4 (see [Targets and Horizons](targets-and-horizons)) |
 | [`target_end_date`](#target-end-date) | date | Date as **YYYY-MM-DD**, the last day (Saturday) of the target week |
 | [`location`](#location) | string | An **ISO-2** country code |
 | [`type`](#type) | string | One of **"point"** or **"quantile"**|
@@ -46,7 +46,7 @@ Values in the `target` column must be a character (string) and be one of the fol
 - **"_#_ wk ahead inc death"**
 
 ###### "_#_ wk ahead"
-"_#_" will usually be a number between 1 and 4.
+"_#_" will usually be a number between -2 and 4.
 
 For the week ahead horizon, we use Epidemiological Weeks (EW) defined by the [US CDC](https://wwwn.cdc.gov/nndss/document/MMWR_Week_overview.pdf). Each week starts on Sunday and ends on Saturday. See [here](Targets-and-horizons#date-format) for more detail on EW weeks, and the [template file](https://github.com/epiforecasts/covid19-forecast-hub-europe/blob/main/template/date-to-epiweek.csv) for csv files converting between dates and EW weeks.
 
