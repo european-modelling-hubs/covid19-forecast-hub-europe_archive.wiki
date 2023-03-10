@@ -21,7 +21,7 @@ We only use **incident** forecasts: the count of new hospitalisations (or cases/
 We evaluate forecasts against:
 
 - Hospitalisation data synthesised by [Our World in Data](https://ourworldindata.org/covid-hospitalizations)
-- Case and death data collated by [Johns Hopkins University](https://github.com/CSSEGISandData/COVID-19)
+- Case and death data collated by the [ECDC](https://www.ecdc.europa.eu/en/publications-data/data-national-14-day-notification-rate-covid-19)
 
 We recommend using these datasets as the basis for forecasts. 
 
